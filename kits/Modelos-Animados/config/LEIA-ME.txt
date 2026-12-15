@@ -1,0 +1,1 @@
+canal.json: perfil usado ao criar projetos novos (formato, idioma). voz.json: criado pelos comandos de voz (node tools/voz.mjs). Chaves ficam SÓ no arquivo .env da pasta principal.

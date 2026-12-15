@@ -1,0 +1,68 @@
+MODELOS ANIMADOS — crie vídeos animados 3D para qualquer nicho com o Claude Code ou o Codex
+=========================================================================================
+
+O QUE É
+  Um kit completo: motor de animação 3D (bonecos com rosto e boca que mexem, cenários,
+  câmera, cartões 2D), trilha original, efeitos sonoros livres, voz (grátis ou paga, em vários
+  idiomas) e um ASSISTENTE que faz perguntas e conduz tudo, do tema ao vídeo pronto com
+  thumbnail e texto de postagem.
+
+COMO USAR (3 passos)
+  1) Extraia este ZIP numa pasta com espaço livre (de preferência fora do disco C:),
+     por exemplo  D:\Modelos Animados
+  2) Abra a pasta:
+       - Claude Code (app Claude > aba Code, VS Code ou terminal): abra/importe a pasta "Modelos Animados".
+       - Codex: abra o terminal dentro da pasta e rode  codex
+  3) Escreva:  executar
+     (no Claude Code também funciona  /modelos-animados )
+
+  Na primeira vez, o assistente confere o computador e pede para instalar o que faltar
+  (Node.js, FFmpeg, Python). Depois ele pergunta:
+     - formato: horizontal 16:9 ou vertical 9:16
+     - URL do canal de referência (ou "não tenho canal de referência")
+     - caminho de um vídeo modelo no seu computador para ele analisar (ou "não tenho")
+       dica: no Windows, botão direito no arquivo > "Copiar como caminho"
+     - nicho e tema (ou ele propõe temas)
+     - idioma, ou multilíngue (o mesmo vídeo em vários idiomas)
+     - duração do vídeo
+     - voz: grátis (várias vozes, 70+ idiomas), grátis offline, ElevenLabs ou DarkPlanner (com a SUA conta)
+     - thumbnail: feita pelo Codex, prompt pronto ou montada com pesquisa na web
+  Ele escreve o roteiro e ESPERA você aprovar; gera o áudio; mostra uma PRÉVIA e espera você
+  liberar; e entrega em  videos\<data>-<titulo>\Postar\  o vídeo, a thumbnail e o SEO.
+
+PRECISA TER
+  - Windows 10/11, 8 GB de RAM (16 GB recomendado), ~3 GB livres (+ ~2 GB se usar o Whisper local)
+  - Placa de vídeo ajuda muito no render (funciona sem, só fica mais lento)
+  - Claude Code (assinatura Claude) e/ou Codex (assinatura ChatGPT)
+  - Opcional, para o assistente pesquisar e baixar coisas no navegador:
+      app Claude (aba Code) já tem navegador embutido;
+      no Claude Code pelo terminal/VS Code, instale a extensão "Claude" no Google Chrome
+      (Chrome Web Store) e ative com o comando  /chrome
+
+INSTALAÇÃO MANUAL (se preferir fazer você mesmo)
+  Na pasta do kit, no PowerShell:
+     powershell -ExecutionPolicy Bypass -File instalar.ps1
+     powershell -ExecutionPolicy Bypass -File instalar.ps1 -IA -Efeitos    (Whisper local + efeitos CC0)
+
+SUAS CHAVES
+  O kit NÃO vem com chave nenhuma. Se for usar voz paga, copie ".env.example" para ".env" e
+  coloque a chave da SUA conta. Nunca envie o arquivo .env para ninguém.
+
+DIREITOS
+  - A trilha é original (sintetizada pelo kit). Música da internet não é usada.
+  - Efeitos sonoros: só CC0 (domínio público), com créditos em sfx\CREDITOS.md.
+  - O assistente estuda a referência para aprender o RITMO e a ESTRUTURA, e cria personagens,
+    cores, roteiro e thumbnail próprios. Não use o kit para copiar outro canal.
+
+PASTAS
+  .claude\skills\modelos-animados\   o assistente (passo a passo e guias)
+  canal\      perfil, identidade visual e vozes do SEU canal
+  videos\     seus vídeos (Roteiro, Audio, Postar)
+  projects\   projetos de animação (exemplo pronto: exemplo-casa)
+  engine\ assets\ tools\ templates\ docs\ catalog\ preview\   o motor
+  sfx\        efeitos sonoros CC0 (baixados na instalação)
+
+TESTE RÁPIDO DO MOTOR (depois da instalação)
+     node tools\check.mjs
+     node tools\render.mjs projects\exemplo-casa --quadros
+     npm run preview      e abra  http://localhost:5173

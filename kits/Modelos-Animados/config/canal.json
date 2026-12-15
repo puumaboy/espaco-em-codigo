@@ -1,0 +1,14 @@
+{
+  "nomeCanal": "",
+  "idioma": "pt-BR",
+  "nicho": "",
+  "tom": "",
+  "estiloNarracao": "narrador + personagens, frases curtas, números por extenso",
+  "formatoPadrao": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracaoPadraoSegundos": 60,
+  "_leia": "Preenchido pelo assistente na entrevista (canal/perfil.json). formatoPadrao: 1920x1080 = 16:9; 1080x1920 = 9:16."
+}

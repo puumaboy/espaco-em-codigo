@@ -1,0 +1,46 @@
+{
+  "nomeCanal": "Finança 3D",
+  "idioma": "pt-BR",
+  "mercado": "Brasil",
+  "moeda": "BRL",
+  "nicho": "educação financeira, poder de compra, orçamento, dívidas, investimentos e negócios",
+  "tom": "direto, cotidiano e explicativo",
+  "estiloNarracao": "narrador único, frases curtas e números escritos para serem falados",
+  "elenco": {
+    "guia": "mulher",
+    "especialista": "engenheira",
+    "curiosos": [
+      "homem",
+      "velhinho"
+    ]
+  },
+  "estiloVisual": {
+    "horario": "dia",
+    "fundo": "interior",
+    "chao": "madeira",
+    "paleta": {
+      "base": "#17354A",
+      "saldo": "#2E9D75",
+      "dinheiro": "#F1C550",
+      "custo": "#D3654C"
+    },
+    "regra": "mostre o dinheiro ou o objeto mudando de lugar, quantidade ou estado dentro de um cenário low-poly"
+  },
+  "mecanismoUnico": "o público vê o dinheiro se mover e a consequência de cada mudança aparecer",
+  "abertura": "situação cotidiana com pergunta ou contraste verificável",
+  "fechamento": "retome o gancho com a consequência e use uma pergunta específica se couber",
+  "capa": "personagem e objeto do tema com contraste claro e texto curto",
+  "postagem": {
+    "hashtagsFixas": [
+      "#financaspessoais"
+    ],
+    "videoRelacionado": "",
+    "linkFixo": ""
+  },
+  "formatoPadrao": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracaoPadraoSegundos": 45
+}

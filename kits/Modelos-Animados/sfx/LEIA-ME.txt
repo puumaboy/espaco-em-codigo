@@ -1,0 +1,4 @@
+Biblioteca de efeitos sonoros CC0 (domínio público), baixada do Freesound pelo próprio kit:
+  .venv\Scripts\python.exe -I tools\baixar_sfx_cc0.py
+(ou: powershell -ExecutionPolicy Bypass -File instalar.ps1 -Efeitos)
+Cada categoria vira uma pasta aqui; créditos em CREDITOS.md. Música NUNCA é baixada: a trilha é original do kit.

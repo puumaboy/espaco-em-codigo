@@ -1,0 +1,4 @@
+# Opcional: Whisper local (conferir a voz e alinhar legendas por palavra). ~2 GB.
+# Com placa NVIDIA, instale antes o torch com CUDA (veja https://pytorch.org/get-started/locally/).
+openai-whisper
+torch

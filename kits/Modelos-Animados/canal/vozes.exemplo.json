@@ -1,0 +1,10 @@
+{
+  "_leia": "Copie para vozes.json. Nome do locutor (igual ao roteiro_tts.txt) -> voz do provedor. edge: rode 'python -I tools/tts/edge_multivoz.py vozes pt-BR' para ver as vozes.",
+  "provedor": "edge",
+  "idioma": "pt-BR",
+  "locutores": {
+    "NARRADOR": "pt-BR-AntonioNeural",
+    "PERSONAGEM1": "pt-BR-FranciscaNeural",
+    "PERSONAGEM2": "pt-BR-ThalitaMultilingualNeural"
+  }
+}

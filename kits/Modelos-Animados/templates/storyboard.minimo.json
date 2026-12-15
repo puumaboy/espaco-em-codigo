@@ -1,0 +1,842 @@
+{
+  "versao": 1,
+  "titulo": "TÍTULO DO VÍDEO",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 15.2,
+  "audio": "narracao.wav",
+  "palavras": "palavras.json",
+  "legendas": {
+    "ativo": true,
+    "palavrasPorBloco": 1,
+    "corDestaque": "#FFFFFF",
+    "posicaoY": 0.84
+  },
+  "ambiente": {
+    "horario": "dia",
+    "fundo": "interior",
+    "chao": "madeira",
+    "nuvens": false
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 5.05,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            0,
+            0
+          ],
+          "params": {
+            "tamanho": [
+              3.15,
+              0.9,
+              2.14
+            ],
+            "cor": "#17354A"
+          }
+        },
+        {
+          "id": "tampo",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            0.9,
+            0
+          ],
+          "params": {
+            "tamanho": [
+              3.35,
+              0.12,
+              2.32
+            ],
+            "cor": "#D7B491"
+          }
+        },
+        {
+          "id": "bandeja",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            1.02,
+            0.02
+          ],
+          "params": {
+            "tamanho": [
+              2.76,
+              0.07,
+              1.32
+            ],
+            "cor": "#7AB8AC"
+          }
+        },
+        {
+          "id": "cartao",
+          "asset": "forma",
+          "pos": [
+            -1.6800000000000002,
+            1.02,
+            0.81
+          ],
+          "params": {
+            "tamanho": [
+              0.48,
+              0.075,
+              0.29
+            ],
+            "cor": "#F1C550"
+          },
+          "movimentos": [
+            {
+              "de": 0.45,
+              "ate": 1.2,
+              "para": [
+                -1.1600000000000001,
+                0.86
+              ]
+            }
+          ],
+          "anim": {
+            "pos": [
+              [
+                0.45,
+                [
+                  -1.6800000000000002,
+                  1.02,
+                  0.81
+                ]
+              ],
+              [
+                1.2,
+                [
+                  -1.1600000000000001,
+                  1.02,
+                  0.86
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "item-5",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.09,
+            -0.34
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.34,
+              0.33
+            ],
+            "cor": "#2E9D75"
+          }
+        },
+        {
+          "id": "tampa-5",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.43,
+            -0.34
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.065,
+              0.33
+            ],
+            "cor": "#FFF1CF"
+          }
+        },
+        {
+          "id": "item-10",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.09,
+            0.72
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.34,
+              0.33
+            ],
+            "cor": "#2E9D75"
+          },
+          "movimentos": [
+            {
+              "de": 0.15,
+              "ate": 0.65,
+              "para": [
+                0.37,
+                0.29
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tampa-10",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.43,
+            0.72
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.065,
+              0.33
+            ],
+            "cor": "#FFF1CF"
+          },
+          "movimentos": [
+            {
+              "de": 0.15,
+              "ate": 0.65,
+              "para": [
+                0.37,
+                0.29
+              ]
+            }
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "mulher",
+          "pos": [
+            1.7,
+            0,
+            -0.12
+          ],
+          "overrides": {
+            "height": 1.13,
+            "top": {
+              "color": "#247D72"
+            }
+          },
+          "viraPara": [
+            {
+              "em": 0,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 0.48,
+              "ate": 1.76,
+              "params": {
+                "dir": "down"
+              }
+            },
+            {
+              "clip": "talk",
+              "de": 0,
+              "ate": 4.86,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face"
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "fov": 38,
+        "de": {
+          "pos": [
+            0.75,
+            3.05,
+            5.25
+          ],
+          "olha": [
+            0.05,
+            1.12,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            0.6,
+            2.92,
+            5.02
+          ],
+          "olha": [
+            0.05,
+            1.12,
+            0
+          ]
+        }
+      },
+      "textos": [
+        {
+          "texto": "PERGUNTA DO GANCHO?",
+          "de": 0,
+          "ate": 4.98,
+          "estilo": "titulo"
+        }
+      ],
+      "elementos": []
+    },
+    {
+      "inicio": 5.05,
+      "fim": 9.35,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            0,
+            0
+          ],
+          "params": {
+            "tamanho": [
+              3.15,
+              0.9,
+              2.14
+            ],
+            "cor": "#17354A"
+          }
+        },
+        {
+          "id": "tampo",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            0.9,
+            0
+          ],
+          "params": {
+            "tamanho": [
+              3.35,
+              0.12,
+              2.32
+            ],
+            "cor": "#D7B491"
+          }
+        },
+        {
+          "id": "bandeja",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            1.02,
+            0.02
+          ],
+          "params": {
+            "tamanho": [
+              2.76,
+              0.07,
+              1.32
+            ],
+            "cor": "#7AB8AC"
+          }
+        },
+        {
+          "id": "cartao",
+          "asset": "forma",
+          "pos": [
+            -1.1600000000000001,
+            1.02,
+            0.86
+          ],
+          "params": {
+            "tamanho": [
+              0.48,
+              0.075,
+              0.29
+            ],
+            "cor": "#F1C550"
+          },
+          "movimentos": [
+            {
+              "de": 5.5,
+              "ate": 6.25,
+              "para": [
+                -0.87,
+                0.88
+              ]
+            }
+          ],
+          "anim": {
+            "pos": [
+              [
+                5.5,
+                [
+                  -1.1600000000000001,
+                  1.02,
+                  0.86
+                ]
+              ],
+              [
+                6.25,
+                [
+                  -0.87,
+                  1.02,
+                  0.88
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "item-5",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.09,
+            -0.34
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.34,
+              0.33
+            ],
+            "cor": "#2E9D75"
+          }
+        },
+        {
+          "id": "tampa-5",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.43,
+            -0.34
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.065,
+              0.33
+            ],
+            "cor": "#FFF1CF"
+          }
+        },
+        {
+          "id": "item-10",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.09,
+            0.29
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.34,
+              0.33
+            ],
+            "cor": "#2E9D75"
+          }
+        },
+        {
+          "id": "tampa-10",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.43,
+            0.29
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.065,
+              0.33
+            ],
+            "cor": "#FFF1CF"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "mulher",
+          "pos": [
+            1.7,
+            0,
+            -0.12
+          ],
+          "overrides": {
+            "height": 1.13,
+            "top": {
+              "color": "#247D72"
+            }
+          },
+          "viraPara": [
+            {
+              "em": 5.05,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 7,
+              "ate": 8.55,
+              "params": {
+                "dir": "down"
+              }
+            },
+            {
+              "clip": "talk",
+              "de": 5.05,
+              "ate": 9.16,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face"
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "fov": 39,
+        "de": {
+          "pos": [
+            -0.95,
+            3.68,
+            4.7
+          ],
+          "olha": [
+            -0.2,
+            1.03,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            -0.78,
+            3.52,
+            4.5
+          ],
+          "olha": [
+            -0.2,
+            1.03,
+            0
+          ]
+        }
+      },
+      "textos": [],
+      "elementos": []
+    },
+    {
+      "inicio": 9.35,
+      "fim": 15.2,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            0,
+            0
+          ],
+          "params": {
+            "tamanho": [
+              3.15,
+              0.9,
+              2.14
+            ],
+            "cor": "#17354A"
+          }
+        },
+        {
+          "id": "tampo",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            0.9,
+            0
+          ],
+          "params": {
+            "tamanho": [
+              3.35,
+              0.12,
+              2.32
+            ],
+            "cor": "#D7B491"
+          }
+        },
+        {
+          "id": "bandeja",
+          "asset": "forma",
+          "pos": [
+            -0.65,
+            1.02,
+            0.02
+          ],
+          "params": {
+            "tamanho": [
+              2.76,
+              0.07,
+              1.32
+            ],
+            "cor": "#7AB8AC"
+          }
+        },
+        {
+          "id": "cartao",
+          "asset": "forma",
+          "pos": [
+            -0.87,
+            1.02,
+            0.88
+          ],
+          "params": {
+            "tamanho": [
+              0.48,
+              0.075,
+              0.29
+            ],
+            "cor": "#F1C550"
+          },
+          "movimentos": [
+            {
+              "de": 9.799999999999999,
+              "ate": 10.549999999999999,
+              "para": [
+                -0.77,
+                0.92
+              ]
+            }
+          ],
+          "anim": {
+            "pos": [
+              [
+                9.799999999999999,
+                [
+                  -0.87,
+                  1.02,
+                  0.88
+                ]
+              ],
+              [
+                10.549999999999999,
+                [
+                  -0.77,
+                  1.02,
+                  0.92
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "item-5",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.09,
+            -0.34
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.34,
+              0.33
+            ],
+            "cor": "#D3654C"
+          },
+          "movimentos": [
+            {
+              "de": 10.4,
+              "ate": 11.200000000000001,
+              "para": [
+                0.8099999999999999,
+                -0.34
+              ]
+            }
+          ],
+          "some": 11.4
+        },
+        {
+          "id": "tampa-5",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.43,
+            -0.34
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.065,
+              0.33
+            ],
+            "cor": "#FFF1CF"
+          },
+          "movimentos": [
+            {
+              "de": 10.4,
+              "ate": 11.200000000000001,
+              "para": [
+                0.8099999999999999,
+                -0.34
+              ]
+            }
+          ],
+          "some": 11.4
+        },
+        {
+          "id": "item-10",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.09,
+            0.29
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.34,
+              0.33
+            ],
+            "cor": "#D3654C"
+          },
+          "movimentos": [
+            {
+              "de": 10.780000000000001,
+              "ate": 11.580000000000002,
+              "para": [
+                0.8099999999999999,
+                0.29
+              ]
+            }
+          ],
+          "some": 11.780000000000001
+        },
+        {
+          "id": "tampa-10",
+          "asset": "forma",
+          "pos": [
+            0.37,
+            1.43,
+            0.29
+          ],
+          "params": {
+            "tamanho": [
+              0.34,
+              0.065,
+              0.33
+            ],
+            "cor": "#FFF1CF"
+          },
+          "movimentos": [
+            {
+              "de": 10.780000000000001,
+              "ate": 11.580000000000002,
+              "para": [
+                0.8099999999999999,
+                0.29
+              ]
+            }
+          ],
+          "some": 11.780000000000001
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "mulher",
+          "pos": [
+            1.7,
+            0,
+            -0.12
+          ],
+          "overrides": {
+            "height": 1.13,
+            "top": {
+              "color": "#247D72"
+            }
+          },
+          "viraPara": [
+            {
+              "em": 9.35,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 10.44,
+              "ate": 12.12,
+              "params": {
+                "dir": "down"
+              }
+            },
+            {
+              "clip": "talk",
+              "de": 9.35,
+              "ate": 14.69,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face"
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "fov": 39,
+        "de": {
+          "pos": [
+            0.6,
+            3.65,
+            4.8
+          ],
+          "olha": [
+            0.0,
+            1.02,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            0.45,
+            3.47,
+            4.6
+          ],
+          "olha": [
+            0.0,
+            1.02,
+            0
+          ]
+        }
+      },
+      "textos": [
+        {
+          "texto": "PERGUNTA FINAL?",
+          "de": 13.05,
+          "ate": 15.2,
+          "estilo": "pergunta"
+        }
+      ],
+      "elementos": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Pasta do SEU canal. O assistente cria aqui:
+  perfil.json            respostas da entrevista (formato, referência, idioma, voz, duração…)
+  analise-referencia.md  o que aprendemos com a referência (só a mecânica)
+  identidade.json        paleta, fonte, elenco e cenários do seu canal
+  vozes.json             qual voz faz cada personagem (modelo: vozes.exemplo.json)
+  temas-usados.md        temas já feitos (para nunca repetir)
+  _estudo\               material de estudo privado (não publicar)

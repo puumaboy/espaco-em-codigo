@@ -1,0 +1,5 @@
+{
+ "_leia": "Identidade visual de cada vídeo (anti-reuso). A pré-checagem dá ERRO se um vídeo novo repetir estilo, fundo ou apresentador de outro. Vídeo novo = criar um estilo novo (objetos, cenário, pessoas, enquadramentos) e registrar aqui.",
+ "estilos": {},
+ "videos": {}
+}

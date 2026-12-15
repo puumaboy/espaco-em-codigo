@@ -1,0 +1,4 @@
+Cada vídeo ganha uma pasta: AAAA-MM-DD-<titulo-curto>\
+  Roteiro\  roteiro.txt, roteiro_tts.txt, vozes.txt (e uma subpasta por idioma, se for multilíngue)
+  Audio\    narração nivelada + legenda .srt
+  Postar\   vídeo final .mp4, thumbnail.png, SEO.txt, CREDITOS.txt, Titulo.txt
