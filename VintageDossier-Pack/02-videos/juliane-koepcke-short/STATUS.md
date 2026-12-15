@@ -1,2 +1,2 @@
-# STATUS — juliane-koepcke-short (Dossier vintage, SOMENTE short; série Sobreviventes Impossíveis)
-Etapa atual: 2 concluída. Próximo: Etapa 3 (duração). Projeto individual.
+# STATUS — juliane-koepcke-short
+Etapa atual: 4 concluída (script.md, script_spoken.txt, 60 s vertical). Próximo: Etapa 5 (assets).
