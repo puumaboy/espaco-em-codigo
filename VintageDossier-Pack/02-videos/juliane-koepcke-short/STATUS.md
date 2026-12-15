@@ -1,2 +1,2 @@
 # STATUS — juliane-koepcke-short
-Etapa 6. Em in/: vo_01.mp3; 06_tempestade.png (boa, vertical); 03_selva, 05_morcego, 07_riacho_ia (IA, 464x412, ilustracao); 07_riacho.jpg (recorte). NAO usar: retrato, aviao LANSA e Panguana gerados por IA (pessoa/objeto real falsificado). Faltam: 01_juliane, 02_electra, 04_panguana reais. Aguardando "start".
+Etapa 6 quase completa. Em in/: vo_01.mp3; 06_tempestade.png; 03_selva, 03b_selva_janela, 05_morcego, 07_riacho, 01_juliane_silhueta (ilustr.), 02_aviao_generico (ilustr.). Faltam (opcionais): 01_juliane real, 02_electra real, 04_panguana (usar etiqueta). Aguardando "start".
