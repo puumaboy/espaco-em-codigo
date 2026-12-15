@@ -9,3 +9,6 @@ _example-ww2 | 5 | 8 board on map | leader prints pinned on map, strings to Wars
 Topics already made: WW2 start (Poland 1939, sample only)
 
 Topics already made: D.B. Cooper (feito pela pessoa, fora do kit)
+
+juliane-koepcke-short | 1-9 | dossier short vertical 1080x1920 | desk/prints mono, camera desliza em 7 areas da esquerda para a direita | contador de dias, estampas, caneta vermelha sobre riacho | selva, riacho, morcego, tempestade
+Topics already made: Juliane Koepcke (short, Sobreviventes Impossiveis)

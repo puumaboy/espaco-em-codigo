@@ -1,2 +1,2 @@
 # STATUS — juliane-koepcke-short
-Etapa 6 quase completa. Em in/: vo_01.mp3; 06_tempestade.png; 03_selva, 03b_selva_janela, 05_morcego, 07_riacho, 01_juliane_silhueta (ilustr.), 02_aviao_generico (ilustr.). Faltam (opcionais): 01_juliane real, 02_electra real, 04_panguana (usar etiqueta). Aguardando "start".
+Etapa 7 concluida: 99-exports/juliane-koepcke-short.mp4 (1080x1920, 30 qps, 65,02 s, -17,8 LUFS). Etapa 8 (revisoes) aguardando pedidos. O MP4 nao esta no git (94 MB).

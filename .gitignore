@@ -37,3 +37,5 @@ referencias/
 
 # Render do Dossier: pedaços temporários
 VintageDossier-Pack/99-exports/.chunks_*/
+
+VintageDossier-Pack/99-exports/*.mp4
