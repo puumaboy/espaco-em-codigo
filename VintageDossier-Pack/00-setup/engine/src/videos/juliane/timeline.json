@@ -1,0 +1,372 @@
+{
+ "fps": 30,
+ "duration": 65.02,
+ "ev": {
+  "A_roll": {
+   "kind": "roll",
+   "t": 1.06,
+   "t2": 1.8,
+   "from": 0,
+   "to": 3
+  },
+  "A_lab": {
+   "kind": "type",
+   "t": 2.54,
+   "text": "PRESA AO ASSENTO",
+   "cps": 22,
+   "ding": true
+  },
+  "A_circle": {
+   "kind": "draw",
+   "t": 3.5,
+   "dur": 0.6
+  },
+  "A_stamp": {
+   "kind": "hit",
+   "t": 4.56
+  },
+  "B_day": {
+   "kind": "type",
+   "t": 5.76,
+   "text": "24 DEZ",
+   "cps": 12,
+   "ding": true
+  },
+  "B_year": {
+   "kind": "roll",
+   "t": 6.6,
+   "t2": 7.44,
+   "from": 1961,
+   "to": 1971
+  },
+  "B_peru": {
+   "kind": "type",
+   "t": 9.84,
+   "text": "PERU",
+   "cps": 10
+  },
+  "B_route": {
+   "kind": "type",
+   "t": 10.45,
+   "text": "LIMA > PUCALLPA",
+   "cps": 20
+  },
+  "B_lansa": {
+   "kind": "type",
+   "t": 11.95,
+   "text": "LANSA 508",
+   "cps": 16
+  },
+  "B_circle": {
+   "kind": "draw",
+   "t": 12.9,
+   "dur": 0.5
+  },
+  "C_name": {
+   "kind": "type",
+   "t": 14.62,
+   "text": "JULIANE KOEPCKE",
+   "cps": 20
+  },
+  "C_age": {
+   "kind": "type",
+   "t": 15.66,
+   "text": "17 ANOS",
+   "cps": 14
+  },
+  "C_91": {
+   "kind": "roll",
+   "t": 17.22,
+   "t2": 18.2,
+   "from": 60,
+   "to": 91
+  },
+  "C_dead": {
+   "kind": "type",
+   "t": 18.44,
+   "text": "PESSOAS MORREM",
+   "cps": 22
+  },
+  "C_surv": {
+   "kind": "type",
+   "t": 19.68,
+   "text": "SOBREVIVENTES: 0",
+   "cps": 20
+  },
+  "C_strike": {
+   "kind": "draw",
+   "t": 20.45,
+   "dur": 0.35
+  },
+  "D_lab": {
+   "kind": "type",
+   "t": 23.4,
+   "text": "SELVA AMAZ\u00d4NICA",
+   "cps": 18
+  },
+  "D_fil": {
+   "kind": "type",
+   "t": 25.92,
+   "text": "FILHA DE BI\u00d3LOGOS",
+   "cps": 20
+  },
+  "D_ale": {
+   "kind": "type",
+   "t": 26.54,
+   "text": "ALEM\u00c3ES",
+   "cps": 14
+  },
+  "D_est": {
+   "kind": "type",
+   "t": 28.24,
+   "text": "ESTA\u00c7\u00c3O DE PESQUISA",
+   "cps": 22
+  },
+  "D_pan": {
+   "kind": "type",
+   "t": 28.94,
+   "text": "PANGUANA, PERU",
+   "cps": 20
+  },
+  "E_rule": {
+   "kind": "type",
+   "t": 30.48,
+   "text": "REGRA N\u00ba 1",
+   "cps": 14
+  },
+  "E_water": {
+   "kind": "type",
+   "t": 31.74,
+   "text": "SIGA A \u00c1GUA",
+   "cps": 14,
+   "ding": true
+  },
+  "E_route": {
+   "kind": "draw",
+   "t": 34.1,
+   "dur": 2.3
+  },
+  "E_densa": {
+   "kind": "type",
+   "t": 37.78,
+   "text": "DENSA",
+   "cps": 10
+  },
+  "E_umida": {
+   "kind": "type",
+   "t": 38.64,
+   "text": "\u00daMIDA",
+   "cps": 10
+  },
+  "E_perigos": {
+   "kind": "type",
+   "t": 40.14,
+   "text": "PERIGOS",
+   "cps": 14
+  },
+  "E_ferida": {
+   "kind": "type",
+   "t": 42.16,
+   "text": "FERIDA",
+   "cps": 10
+  },
+  "E_sem": {
+   "kind": "type",
+   "t": 43.38,
+   "text": "SEM NINGU\u00c9M",
+   "cps": 18
+  },
+  "E_dias": {
+   "kind": "roll",
+   "t": 45.5,
+   "t2": 46.5,
+   "from": 1,
+   "to": 11
+  },
+  "E_pin": {
+   "kind": "hit",
+   "t": 48.06
+  },
+  "E_stamp": {
+   "kind": "hit",
+   "t": 49.68
+  },
+  "F_q1": {
+   "kind": "type",
+   "t": 52.48,
+   "text": "PARAQUEDAS?",
+   "cps": 14
+  },
+  "F_q2": {
+   "kind": "type",
+   "t": 53.5,
+   "text": "TEMPESTADE?",
+   "cps": 14
+  },
+  "F_stamp": {
+   "kind": "hit",
+   "t": 54.9
+  },
+  "G_lab": {
+   "kind": "type",
+   "t": 58.0,
+   "text": "ESTUDA MORCEGOS",
+   "cps": 16
+  },
+  "G_circle": {
+   "kind": "draw",
+   "t": 61.12,
+   "dur": 0.5
+  },
+  "G_q": {
+   "kind": "type",
+   "t": 62.0,
+   "text": "COMO ALGU\u00c9M SOBREVIVE A ISSO?",
+   "cps": 16
+  }
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "name": "projector",
+   "gain": -27,
+   "loop": true
+  },
+  {
+   "t": 0,
+   "name": "flash",
+   "gain": -22,
+   "offset": 0.45
+  },
+  {
+   "t": 0,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 3.5,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 4.56,
+   "name": "stamp",
+   "gain": -12
+  },
+  {
+   "t": 4.9,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 11.24,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 12.9,
+   "name": "boom",
+   "gain": -9
+  },
+  {
+   "t": 12.9,
+   "name": "flash",
+   "gain": -20
+  },
+  {
+   "t": 12.9,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 13.35,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 13.89,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 20.45,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 20.85,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 21.49,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 24.19,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 29.85,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 30.64,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 34.1,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 48.06,
+   "name": "pin",
+   "gain": -15
+  },
+  {
+   "t": 49.68,
+   "name": "stamp",
+   "gain": -12
+  },
+  {
+   "t": 49.9,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 50.44,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 54.9,
+   "name": "stamp",
+   "gain": -12
+  },
+  {
+   "t": 55.95,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 57.24,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 59.24,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 61.12,
+   "name": "pen",
+   "gain": -15
+  }
+ ]
+}
