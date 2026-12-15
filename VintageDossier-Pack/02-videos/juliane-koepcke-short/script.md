@@ -1,11 +1,11 @@
 # Juliane Koepcke — Short 60 s, vertical 1080x1920 (Dossier vintage)
-Alvo ~150 palavras. Narração em português, tom calmo de documentário.
+Alvo ~150 palavras. Narração em português, tom calmo de documentário. Termina sem fechamento e emenda com o início (loop).
 
 ## Capítulo 1 - A queda (0:00–0:20)
-Véspera de Natal de mil novecentos e setenta e um, no Peru. Um avião entra numa tempestade.
-De repente, ele se desfaz no ar. Dezessete anos, Juliane Koepcke cai três mil metros.
-Ainda presa ao assento. Sozinha.
-Noventa e uma pessoas morrem. Ninguém espera encontrar sobreviventes. Ela acorda no meio da selva amazônica.
+Ela caiu três mil metros, presa a uma cadeira. E sobreviveu.
+Véspera de Natal de mil novecentos e setenta e um, no Peru. Um avião entra numa tempestade e se desfaz no ar.
+Juliane Koepcke tem dezessete anos. Noventa e uma pessoas morrem. Ninguém espera encontrar sobreviventes.
+Ela acorda sozinha, no meio da selva amazônica.
 
 ## Capítulo 2 - A selva (0:20–0:48)
 Juliane é filha de biólogos alemães, e cresceu numa estação de pesquisa na floresta.
