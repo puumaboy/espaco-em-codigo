@@ -1,6 +1,7 @@
 import * as THREE from './lib/three.module.js';
 import * as T from './toon.js';
 import * as P from './paint.js';
+import { makeChar, poseChar } from './char3d.js';
 import { SHOTS, TOTAL, shotAt, camAt, dofAt, LIGHTS, lightFor, actorsAt, worldAt, fxAt, overlayAt } from './story.js';
 
 const W = 1080, H = 1920;
@@ -259,18 +260,25 @@ function placeSun(L, focus) {
 function worldState(S, f) {
   clock.visible = true; hMin.rotation.z = -f * 0.05; hHr.rotation.z = -f * 0.004;
   const d = S.drop;
-  if (S.carrying) { boxG.position.set(-0.55, 1.0, -3.2); boxG.rotation.set(0, 0, 0); }
-  else { const y = lerp_(1.0, 0.25, d * d), rz = d * 0.35; boxG.position.set(-0.55 + d * 0.15, y, -3.2 + d * 0.2); boxG.rotation.set(0, 0.4 * d, rz); }
-  spill.forEach((m, i) => { m.visible = f >= 262; const k = Math.min(1, Math.max(0, (f - 262) / 8)); m.position.set(-0.55 + (0.35 + i * 0.22) * k * (i % 2 ? 1 : -0.6), 0.07, -3.0 + 0.3 * k + i * 0.1); m.rotation.y = i * 0.9; });
-  sitBox.visible = S.sit > 0.02; sitBox.position.y = 0.45 * Math.min(1, S.sit * 1.2);
+  if (S.carrying) { boxG.position.set(-0.55, 0.95, -4.9); boxG.rotation.set(0, 0, 0); }
+  else { const y = lerp_(0.95, 0.25, d * d), rz = d * 0.35; boxG.position.set(-0.55 + d * 0.15, y, -4.9 + d * 0.2); boxG.rotation.set(0, 0.4 * d, rz); }
+  spill.forEach((m, i) => { m.visible = f >= 262; const k = Math.min(1, Math.max(0, (f - 262) / 8)); m.position.set(-0.55 + (0.35 + i * 0.22) * k * (i % 2 ? 1 : -0.6), 0.07, -4.7 + 0.3 * k + i * 0.1); m.rotation.y = i * 0.9; });
+  sitBox.visible = false; sitBox.position.y = 0.45 * Math.min(1, S.sit * 1.2);
   belts.forEach((b) => { const t = ((f * 0.011 + b.i / b.n) % 1); b.m.position.z = -11.5 + t * 21; });
 }
 const lerp_ = (a, b, t) => a + (b - a) * t;
 
+const chars = new Map();
 function drawActors(list, cam) {
   cards.forEach((c) => { c.mesh.visible = c.blob.visible = false; });
-  list.forEach((a, i) => {
-    const c = getCard(i);
+  chars.forEach((c) => { c.root.visible = false; });
+  let ci = 0;
+  list.forEach((a) => {
+    if (a.is3d) {
+      let ch = chars.get(a.id); if (!ch) { ch = makeChar(toon, a.who); ch.face.userData.ndSkip = true; scene.add(ch.root); chars.set(a.id, ch); }
+      ch.root.visible = true; poseChar(ch, a.S, [cam.position.x, cam.position.y, cam.position.z], [a.x, a.y, a.z]); return;
+    }
+    const c = getCard(ci++);
     c.draw(a.key, a.draw);
     c.mesh.visible = true; c.mesh.position.set(a.x, a.y, a.z);
     const s = a.s || 1; c.mesh.scale.set(s * (a.flip ? -1 : 1), s, s);

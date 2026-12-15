@@ -23,68 +23,68 @@ const smooth = E.smooth;
 
 export const LIGHTS = {
   day: { az: 60, el: 52, sky: '#eee6d2', ground: '#8a7a5c', hemi: 1.35, sun: '#fff1dc', sunI: 1.4, fog: '#e9e1cf', fogNear: 60, fogFar: 700,
-    skyTop: '#9bb7de', skyHor: '#e9e1cf', sat: 1.3, vig: 0.2, shadowExt: 12 },
-  fear: { az: 60, el: 52, sky: '#b9c6e4', ground: '#6c6f86', hemi: 1.2, sun: '#cfd9f2', sunI: 1.0, fog: '#cfd6e6', fogNear: 60, fogFar: 700,
+    skyTop: '#9bb7de', skyHor: '#e9e1cf', sat: 1.12, vig: 0.2, shadowExt: 12 },
+  fear: { az: 60, el: 52, sky: '#c8d4ee', ground: '#8a8aa0', hemi: 1.4, sun: '#e2e8f8', sunI: 1.3, fog: '#cfd6e6', fogNear: 60, fogFar: 700,
     skyTop: '#7f94c0', skyHor: '#cfd6e6', sat: 1.05, vig: 0.34, shadowExt: 12 },
-  gold: { az: 60, el: 52, sky: '#ffe8bd', ground: '#a8895a', hemi: 1.45, sun: '#ffd89a', sunI: 1.9, fog: '#ffe9c6', fogNear: 60, fogFar: 700,
-    skyTop: '#ffd9a0', skyHor: '#ffe9c6', sat: 1.35, vig: 0.2, shadowExt: 12 },
+  gold: { az: 60, el: 52, sky: '#fff0d6', ground: '#b09a78', hemi: 1.4, sun: '#ffe6bd', sunI: 1.3, fog: '#ffe9c6', fogNear: 60, fogFar: 700,
+    skyTop: '#ffd9a0', skyHor: '#ffe9c6', sat: 1.1, vig: 0.2, shadowExt: 12 },
 };
 export const lightFor = (S, f) => ({ ...LIGHTS[S.light] });
 
 // ---------- posições ----------
 const EY = 1.47;
-const ARM = [0.3, 0, -2.4], LUC = [-0.55, 0, -3.6];
-const eye = (p, dy = 0) => [p[0], EY + dy, p[2]];
-const chest = (p) => [p[0], 1.18, p[2] + 0.05];
+const ARM = [0.3, 0, -4.2], LUC = [-0.75, 0, -5.4];
+const eye = (p, dy = 0) => [p[0], 1.42 + dy, p[2]];
+const chest = (p) => [p[0], 0.9, p[2] + 0.1];
 // operários: duas fileiras ao longo das esteiras
 const WORK = [
-  ['w1', [-2.3, 0, -1.2]], ['w2', [-2.4, 0, -3.2]], ['w3', [-2.2, 0, -5.0]], ['w4', [-2.4, 0, -6.8]], ['w5', [-2.2, 0, -8.6]],
-  ['w6', [2.9, 0, -1.4]], ['w1', [2.8, 0, -3.4]], ['w2', [2.7, 0, -5.2]], ['w3', [2.9, 0, -7.0]], ['w5', [2.7, 0, -8.8]],
+  ['w1', [-2.5, 0, -2.0]], ['w2', [-2.6, 0, -4.0]], ['w3', [-2.5, 0, -6.0]], ['w4', [-2.6, 0, -8.0]], ['w5', [-2.5, 0, -10.0]],
+  ['w6', [2.9, 0, -2.2]], ['w1', [2.9, 0, -4.2]], ['w2', [2.8, 0, -6.2]], ['w3', [2.9, 0, -8.2]], ['w5', [2.8, 0, -10.0]],
 ];
 
 // ---------- câmeras ----------
 const CAMS = {
   hook: [
-    { f: 0, pos: [0.3, 1.56, 0.0], look: eye(ARM, 0.02), fov: 34 },
-    { f: 60, pos: [0.25, 1.56, -0.1], look: eye(ARM, 0.02), fov: 33.5 },
-    { f: 138, pos: [1.6, 1.7, 1.6], look: [0.0, 1.35, -4.2], fov: 46, path: [[0.9, 1.6, 0.6]] },
+    { f: 0, pos: [0.3, 1.5, -0.2], look: [0.3, 1.42, -4.2], fov: 36 },
+    { f: 60, pos: [0.25, 1.5, -0.3], look: [0.3, 1.42, -4.2], fov: 35.5 },
+    { f: 138, pos: [1.6, 1.7, 1.6], look: [0.0, 1.1, -5.5], fov: 46, path: [[0.9, 1.6, 0.4]] },
   ],
   fabrica: [
-    { f: 139, pos: [1.6, 1.7, 1.6], look: [0.0, 1.35, -4.2], fov: 46 },
-    { f: 200, pos: [-0.6, 1.62, 1.0], look: [0.2, 1.4, -3.4], fov: 44 },
-    { f: 252, pos: [0.2, 1.5, 0.7], look: [-0.1, 1.4, -3.0], fov: 44 },
+    { f: 139, pos: [1.6, 1.7, 1.6], look: [0.0, 1.1, -5.5], fov: 46 },
+    { f: 200, pos: [-0.6, 1.6, 1.0], look: [0.2, 1.1, -4.6], fov: 44 },
+    { f: 252, pos: [0.2, 1.5, 0.5], look: [-0.1, 1.1, -4.6], fov: 44 },
   ],
   grito: [
-    { f: 253, pos: [0.2, 1.5, 0.7], look: [-0.1, 1.4, -3.0], fov: 44 },
-    { f: 344, pos: [0.3, 1.5, 0.3], look: [-0.1, 1.4, -3.0], fov: 41 },
+    { f: 253, pos: [0.2, 1.5, 0.5], look: [-0.1, 1.1, -4.6], fov: 44 },
+    { f: 344, pos: [0.3, 1.5, 0.1], look: [-0.1, 1.1, -4.6], fov: 41 },
   ],
   medo: [
-    { f: 345, pos: [0.3, 1.4, -0.1], look: [0.3, 1.3, -2.4], fov: 38 },
-    { f: 400, pos: [0.3, 1.38, -0.2], look: [0.3, 1.28, -2.4], fov: 35 },
-    { f: 418, pos: [-0.25, 1.46, -1.0], look: [-0.55, 1.4, -3.6], fov: 34, ease: 'easeOut' },
-    { f: 457, pos: [-0.3, 1.45, -1.1], look: [-0.55, 1.4, -3.6], fov: 33 },
+    { f: 345, pos: [0.3, 1.4, -0.4], look: [0.3, 1.25, -4.2], fov: 36 },
+    { f: 400, pos: [0.3, 1.38, -0.5], look: [0.3, 1.22, -4.2], fov: 34 },
+    { f: 418, pos: [-0.4, 1.4, -1.5], look: [-0.7, 1.3, -5.4], fov: 34, ease: 'easeOut' },
+    { f: 457, pos: [-0.45, 1.4, -1.6], look: [-0.7, 1.3, -5.4], fov: 33 },
   ],
   dobra: [
-    { f: 458, pos: [0.55, 1.5, 0.15], look: [0.3, 1.35, -2.4], fov: 40 },
-    { f: 553, pos: [0.4, 1.4, -0.3], look: [0.3, 1.3, -2.4], fov: 32, roll: 3 },
+    { f: 458, pos: [0.55, 1.5, 0.1], look: [0.3, 1.25, -4.2], fov: 40 },
+    { f: 553, pos: [0.4, 1.4, -0.4], look: [0.3, 1.25, -4.2], fov: 32, roll: 3 },
   ],
   trinta: [
-    { f: 554, pos: [0.0, 4.6, 4.6], look: [0.0, 1.0, -4.5], fov: 56 },
-    { f: 640, pos: [0.0, 3.3, 3.0], look: [0.0, 1.0, -3.6], fov: 52, roll: -2 },
+    { f: 554, pos: [0.0, 4.6, 4.6], look: [0.0, 0.9, -5.5], fov: 56 },
+    { f: 640, pos: [0.0, 3.3, 3.0], look: [0.0, 0.9, -5.0], fov: 52, roll: -2 },
   ],
   queda: [
-    { f: 641, pos: [0.3, 1.2, 0.2], look: [0.3, 1.1, -2.4], fov: 42 },
-    { f: 692, pos: [0.3, 0.9, -0.1], look: [0.3, 0.95, -2.4], fov: 40, roll: 4 },
+    { f: 641, pos: [0.3, 1.1, -0.6], look: [0.3, 0.9, -4.2], fov: 42 },
+    { f: 692, pos: [0.3, 0.7, -1.0], look: [0.3, 0.8, -4.2], fov: 40, roll: 4 },
   ],
   calor: [
-    { f: 693, pos: [0.3, 0.9, -0.1], look: [0.3, 0.95, -2.4], fov: 40, roll: 3 },
-    { f: 878, pos: [0.2, 1.4, 0.5], look: [0.3, 1.1, -2.4], fov: 40, roll: 0 },
+    { f: 693, pos: [0.3, 0.7, -1.0], look: [0.3, 0.8, -4.2], fov: 40, roll: 3 },
+    { f: 878, pos: [0.2, 1.3, -0.2], look: [0.3, 1.0, -4.2], fov: 40, roll: 0 },
   ],
   fim: [
-    { f: 879, pos: [0.2, 1.4, 0.5], look: [0.3, 1.2, -2.4], fov: 40 },
-    { f: 940, pos: [0.3, 1.5, 0.1], look: [0.3, 1.4, -2.4], fov: 36 },
-    { f: 1010, pos: [0.0, 2.8, 5.0], look: [0.0, 1.1, -4.0], fov: 55, roll: 2, ease: 'smooth' },
-    { f: 1061, pos: [0.3, 1.56, 0.0], look: eye(ARM, 0.02), fov: 34, ease: 'easeOut' },
+    { f: 879, pos: [0.2, 1.3, -0.2], look: [0.3, 1.1, -4.2], fov: 40 },
+    { f: 940, pos: [0.3, 1.4, -0.2], look: [0.3, 1.42, -4.2], fov: 34 },
+    { f: 1010, pos: [0.0, 2.8, 5.0], look: [0.0, 1.0, -6.0], fov: 55, roll: 2, ease: 'smooth' },
+    { f: 1061, pos: [0.3, 1.5, -0.2], look: [0.3, 1.42, -4.2], fov: 32, ease: 'easeOut' },
   ],
 };
 const KICKS = [{ f: 262, a: 0.05 }, { f: 266, a: 0.04 }, { f: 460, a: 0.05 }, { f: 646, a: 0.07 }, { f: 990, a: 0.03 }];
@@ -104,9 +104,9 @@ const _dofAt = (f) => {
     case 'medo': return { focus: f < 410 ? dist(C.pos, chest(ARM)) : dist(C.pos, eye(LUC)), cinf: 9 };
     case 'dobra': return { focus: dist(C.pos, eye(ARM)), cinf: 8 };
     case 'trinta': return { focus: dist(C.pos, eye(ARM)), cinf: 2 };
-    case 'queda': return { focus: dist(C.pos, [0.3, 1.0, -2.4]), cinf: 6 };
-    case 'calor': return { focus: dist(C.pos, [0.3, 1.1, -2.4]), cinf: 6 };
-    case 'fim': return { focus: dist(C.pos, [0.3, 1.2, -2.4]), cinf: lerp(6, 2, smooth(ramp(f, 960, 1061))) };
+    case 'queda': return { focus: dist(C.pos, [0.3, 0.9, -4.2]), cinf: 6 };
+    case 'calor': return { focus: dist(C.pos, [0.3, 1.0, -4.2]), cinf: 6 };
+    case 'fim': return { focus: dist(C.pos, [0.3, 1.2, -4.2]), cinf: lerp(6, 2, smooth(ramp(f, 960, 1061))) };
   }
   return { focus: 10, cinf: 0 };
 };
@@ -122,7 +122,7 @@ const _worldAt = (f) => ({
 const sitAt = (f) => _worldAt(f).sit;
 
 // ---------- atores ----------
-const R = (T, who, o, pos, extra = {}) => ({ key: who + JSON.stringify(o), draw: (p) => T.romanFront(p, who, o), x: pos[0], y: pos[1], z: pos[2], ...extra });
+const R = (T, who, o, pos, extra = {}) => ({ is3d: true, id: extra.id || who, who, S: o, x: pos[0], y: pos[1], z: pos[2], ...extra });
 const life = (f, seed) => { const i = idle(f, seed); return { bob: q(i.bob, 3), tilt: q(i.tilt, 1), headTilt: q(i.headTilt, 1), blink: blinkAt(f, seed) }; };
 const mood = (f) => (f < 253 ? 'neutral' : f < 693 ? 'fear' : f < 940 ? 'relief' : 'happy');
 
@@ -145,7 +145,7 @@ const _actorsAt = (f, T) => {
     else if (f < 938) { expr = f < 905 ? 'nervous' : 'smile'; L = 'hang'; Rr = f < 920 ? 'belly' : 'hang'; }
     else { expr = f < 978 ? 'smile' : 'laugh'; L = 'hang'; Rr = 'hang'; head = f >= 978 ? q(4 * Math.sin(f * 0.5), 1) : 0; }
     const y = -0.42 * sit;
-    out.push(R(T, 'chefe', { seed: 3, ...life(f, 3), expr, facing: 0, look, L, R: Rr, headTilt: head || life(f, 3).headTilt, blink: expr === 'pained' ? 0 : blinkAt(f, 3) }, [ARM[0], y, ARM[2]], { s: 1.04 }));
+    out.push(R(T, 'chefe', { seed: 3, ...life(f, 3), expr, facing: 0, look, L, R: Rr, headTilt: head || life(f, 3).headTilt, blink: expr === 'pained' ? 0 : blinkAt(f, 3), sit, sweat: expr === 'pained' || expr === 'shock' }, [ARM[0], 0, ARM[2]], { id: 'armando' }));
   }
   // --- Lúcio ---
   if (S.id !== 'hook' || f > 100) {
@@ -155,7 +155,7 @@ const _actorsAt = (f, T) => {
     if (f >= 693) { expr = f < 938 ? 'relief' : 'smile'; L = 'hang'; Rr = 'hang'; }
     if (f >= 978) { expr = 'laugh'; }
     const shake = f >= 300 && f < 693 ? q(2.5 * Math.sin(f * 1.3), 1) : 0;
-    out.push(R(T, 'lucio', { seed: 5, ...life(f, 5), expr, facing: 0, look: 0.6, L, R: Rr, tilt: shake }, LUC));
+    out.push(R(T, 'lucio', { sweat: f >= 300 && f < 693, seed: 5, ...life(f, 5), expr, facing: 0, look: 0.6, L, R: Rr, tilt: shake }, LUC));
   }
   // --- operários ---
   WORK.forEach(([who, pos], k) => {
@@ -164,7 +164,7 @@ const _actorsAt = (f, T) => {
       : m === 'fear' ? { expr: f < 554 ? 'nervous' : 'shock', L: 'cheek', R: 'hang', tilt: q(1.5 * Math.sin(f * 1.1 + k), 1) }
       : m === 'relief' ? { expr: 'relief', L: 'hang', R: 'hang' }
       : { expr: f >= 978 ? 'laugh' : 'smile', L: f >= 978 ? 'belly' : 'hang', R: f >= 978 ? 'point' : 'hang', bob: f >= 978 ? q(Math.abs(Math.sin((f + k * 5) * 0.5)) * 0.03, 3) : 0 };
-    out.push(R(T, who, { seed, ...life(f, seed), facing: pos[0] < 0 ? 1 : -1, look: pos[0] < 0 ? 0.4 : -0.4, ...o }, pos));
+    out.push(R(T, who, { seed, ...life(f, seed), facing: pos[0] < 0 ? 1 : -1, look: pos[0] < 0 ? 0.4 : -0.4, ...o }, pos, { id: 'w' + k }));
   });
   return out;
 };
@@ -203,7 +203,7 @@ const _fxAt = (f, T) => {
   // grito: anel de choque
   for (const a of [262, 464]) if (f >= a && f < a + 10) { const t = q((f - a) / 10); out.push(FX('ring' + a + t, (p) => T.fxRing(p, t), [ARM[0] - 0.4, 1.55, ARM[2] + 0.3], 0.9)); }
   // poeira da queda
-  if (f >= 644 && f < 664) { const t = q((f - 644) / 20), k = q(t * 0.6, 2); out.push(FX('dust' + k, (p) => T.fxDust(p, k, '#e8dcc4'), [ARM[0], 0.15, ARM[2] + 0.4], 1.3 + t, { alpha: q(1 - t, 2) })); }
+  if (f >= 644 && f < 664) { const t = q((f - 644) / 20), k = q(t * 0.6, 2); out.push(FX('dust' + k, (p) => T.fxDust(p, k, '#e8dcc4'), [ARM[0] + 0.5, 0.0, ARM[2] + 0.5], 0.45 + t * 0.3, { alpha: q(0.7 * (1 - t), 2) })); }
   // brilho da virada e do sorriso
   if (f >= 693 && f < 712) { const t = q((f - 693) / 19); out.push(FX('burst' + t, (p) => T.fxBurst(p, t, '#fff3b0'), [ARM[0], 0.95, ARM[2] + 0.2], 0.9)); }
   if (f >= 978 && f < 1010) { const t = q(((f - 978) % 16) / 16); out.push(FX('stars' + t, (p) => T.fxStars(p, t), [ARM[0] + 0.1, 1.9, ARM[2] + 0.1], 0.5)); }
