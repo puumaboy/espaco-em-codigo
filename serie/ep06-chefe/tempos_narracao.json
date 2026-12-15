@@ -1,0 +1,211 @@
+{
+ "duration": 35.89225,
+ "frames30": 1077,
+ "source": "silence-align (cost 0.64)",
+ "segments": [
+  [
+   0.0,
+   1.63871
+  ],
+  [
+   1.86102,
+   2.59504
+  ],
+  [
+   2.73937,
+   4.34135
+  ],
+  [
+   4.6045,
+   5.44521
+  ],
+  [
+   5.6299,
+   7.56265
+  ],
+  [
+   7.73925,
+   8.89815
+  ],
+  [
+   9.31479,
+   10.5496
+  ],
+  [
+   10.7366,
+   11.9897
+  ],
+  [
+   12.3095,
+   13.8026
+  ],
+  [
+   14.1455,
+   15.4506
+  ],
+  [
+   15.7756,
+   16.6733
+  ],
+  [
+   17.1951,
+   18.1805
+  ],
+  [
+   18.5252,
+   19.5224
+  ],
+  [
+   19.8591,
+   20.6625
+  ],
+  [
+   20.8837,
+   21.7209
+  ],
+  [
+   22.0426,
+   23.1271
+  ],
+  [
+   23.5549,
+   25.4216
+  ],
+  [
+   25.9787,
+   27.2314
+  ],
+  [
+   27.464,
+   29.106
+  ],
+  [
+   29.4546,
+   30.3456
+  ],
+  [
+   30.5252,
+   31.1679
+  ],
+  [
+   31.5183,
+   32.6725
+  ],
+  [
+   32.9559,
+   35.6343
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "S\u00f3 por vinte e quatro horas,",
+   "s": 0.0,
+   "e": 1.639
+  },
+  {
+   "text": "ele sentia tudo o que os outros sentiam.",
+   "s": 1.861,
+   "e": 4.341
+  },
+  {
+   "text": "Seu Armando,",
+   "s": 4.604,
+   "e": 5.445
+  },
+  {
+   "text": "chefe de uma f\u00e1brica de sapatos,",
+   "s": 5.63,
+   "e": 7.563
+  },
+  {
+   "text": "s\u00f3 sabia gritar.",
+   "s": 7.739,
+   "e": 8.898
+  },
+  {
+   "text": "Ele gritou com o L\u00facio,",
+   "s": 9.315,
+   "e": 10.55
+  },
+  {
+   "text": "que derrubou uma caixa.",
+   "s": 10.737,
+   "e": 11.99
+  },
+  {
+   "text": "O peito de Armando apertou.",
+   "s": 12.309,
+   "e": 13.803
+  },
+  {
+   "text": "Era o medo do L\u00facio.",
+   "s": 14.146,
+   "e": 15.451
+  },
+  {
+   "text": "Gritou de novo.",
+   "s": 15.776,
+   "e": 16.673
+  },
+  {
+   "text": "O aperto dobrou.",
+   "s": 17.195,
+   "e": 18.18
+  },
+  {
+   "text": "Trinta oper\u00e1rios,",
+   "s": 18.525,
+   "e": 19.522
+  },
+  {
+   "text": "trinta medos,",
+   "s": 19.859,
+   "e": 20.663
+  },
+  {
+   "text": "num peito s\u00f3.",
+   "s": 20.884,
+   "e": 21.721
+  },
+  {
+   "text": "Ele caiu sentado.",
+   "s": 22.043,
+   "e": 23.127
+  },
+  {
+   "text": "Mas ent\u00e3o chegou uma coisa quente.",
+   "s": 23.555,
+   "e": 25.422
+  },
+  {
+   "text": "Era o al\u00edvio de todos,",
+   "s": 25.979,
+   "e": 27.231
+  },
+  {
+   "text": "porque ele tinha parado de gritar.",
+   "s": 27.464,
+   "e": 29.106
+  },
+  {
+   "text": "Armando disse:",
+   "s": 29.455,
+   "e": 30.346
+  },
+  {
+   "text": "desculpa.",
+   "s": 30.525,
+   "e": 31.168
+  },
+  {
+   "text": "E, pela primeira vez,",
+   "s": 31.518,
+   "e": 32.672
+  },
+  {
+   "text": "a f\u00e1brica inteira sentiu o mesmo sorriso.",
+   "s": 32.956,
+   "e": 35.634
+  }
+ ]
+}
