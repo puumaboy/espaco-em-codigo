@@ -1,0 +1,77 @@
+{
+ "fps": 30,
+ "duration": 65.02,
+ "ev": {},
+ "sfx": [
+  {
+   "t": 5.65,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 8.0,
+   "name": "plane",
+   "gain": -26
+  },
+  {
+   "t": 10.25,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 12.9,
+   "name": "boom",
+   "gain": -9
+  },
+  {
+   "t": 14.15,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 17.15,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 21.45,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 24.25,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 30.15,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 36.95,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 46.55,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 50.35,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 56.05,
+   "name": "whip",
+   "gain": -20
+  },
+  {
+   "t": 61.85,
+   "name": "whip",
+   "gain": -20
+  }
+ ]
+}
