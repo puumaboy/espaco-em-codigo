@@ -1,2 +1,2 @@
 # STATUS — juliane-koepcke-short
-Etapa atual: 4 concluída (script.md, script_spoken.txt, 60 s vertical). Próximo: Etapa 5 (assets).
+Etapa: 5 (assets) pendente; voz recebida em in/vo_01.mp3 (72,4 s, mp3 mono 44,1 kHz, -21,4 LUFS). Aguardando "start" só depois das etapas 5 e 6.
