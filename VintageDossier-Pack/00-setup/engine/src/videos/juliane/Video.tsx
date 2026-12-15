@@ -35,9 +35,10 @@ const Lab: React.FC<{ id: string; left: number; top: number; size?: number; red?
   return <TypeLabel text={e.text} t={e.t} cps={e.cps} size={size} bar={!bare} style={{ left: l, top, ...(red ? { background: T.color.red, color: "#f6eee0" } : {}), ...(bare ? { color: T.color.title } : {}) }} />;
 };
 const printAt = (cx: number, cy: number, s0 = 1, r = 0): K[] => [{ t: 0, x: cx, y: cy, s: s0, r }];
-const BigNum: React.FC<{ cx: number; top: number; size: number; t: number; children: React.ReactNode }> = ({ cx, top, size, t, children }) => {
+const BigNum: React.FC<{ cx: number; top: number; size: number; t: number; bg?: boolean; children: React.ReactNode }> = ({ cx, top, size, t, bg, children }) => {
   const { s } = useSec(); const op = interpolate(s, [t - 0.05, t + 0.12], [0, 1], clamp);
-  return <div style={{ position: "absolute", left: cx - 540, width: 1080, top, textAlign: "center", fontFamily: T.font.serif, fontWeight: 700, fontSize: size, color: T.color.title, opacity: op, textShadow: "0 6px 30px rgba(0,0,0,0.7)" }}>{children}</div>;
+  const inner = <div style={{ display: "inline-block", padding: bg ? `${size * 0.05}px ${size * 0.25}px` : 0, background: bg ? "rgba(14,12,10,0.82)" : "none" }}>{children}</div>;
+  return <div style={{ position: "absolute", left: cx - 540, width: 1080, top, textAlign: "center", fontFamily: T.font.serif, fontWeight: 700, fontSize: size, color: T.color.title, opacity: op, textShadow: "0 6px 30px rgba(0,0,0,0.7)" }}>{inner}</div>;
 };
 
 // ---------- world ----------
@@ -118,7 +119,7 @@ const AreaE: React.FC = () => {
     <Lab id="E_perigos" left={AX.E - 390} top={550} size={30} red />
     <Lab id="E_ferida" left={AX.E + 110} top={900} size={30} />
     <Lab id="E_sem" left={AX.E + 110} top={965} size={30} />
-    {s >= E.E_dias.t ? <BigNum cx={AX.E} top={1450} size={170} t={E.E_dias.t}><span style={{ color: T.color.title }}><Roll from={E.E_dias.from} to={E.E_dias.to} t={E.E_dias.t} t2={E.E_dias.t2} /> dias</span></BigNum> : null}
+    {s >= E.E_dias.t ? <BigNum cx={AX.E} top={1120} size={130} t={E.E_dias.t} bg><span style={{ color: T.color.title }}><Roll from={E.E_dias.from} to={E.E_dias.to} t={E.E_dias.t} t2={E.E_dias.t2} /> dias</span></BigNum> : null}
     <Stamp text="ENCONTRADA" t={E.E_stamp.t} x={AX.E + 20} y={760} size={70} rot={-8} />
   </>;
 };
