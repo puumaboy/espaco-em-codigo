@@ -34,3 +34,6 @@ referencias/
 
 # Sistema
 .DS_Store
+
+# Render do Dossier: pedaços temporários
+VintageDossier-Pack/99-exports/.chunks_*/
