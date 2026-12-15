@@ -216,3 +216,12 @@ export const dofAt = (f) => _dofAt(tm(f));
 export const worldAt = (f) => _worldAt(tm(f));
 export const actorsAt = (f, T) => _actorsAt(tm(f), T);
 export const fxAt = (f, T) => _fxAt(tm(f), T);
+
+// ---------- legenda + relógio (estilo do canal) ----------
+const PH = [[0, 55, "Só por vinte e quatro horas,", "24 HORAS"], [56, 136, "ele sentia tudo o que os outros sentiam.", "SENTIA TUDO"], [138, 169, "Seu Armando,", "ARMANDO"], [169, 233, "chefe de uma fábrica de sapatos,", "CHEFE"], [232, 273, "só sabia gritar.", "GRITAR"], [279, 322, "Ele gritou com o Lúcio,", "GRITOU"], [322, 366, "que derrubou uma caixa.", "DERRUBOU"], [369, 420, "O peito de Armando apertou.", "APERTOU"], [424, 470, "Era o medo do Lúcio.", "MEDO"], [473, 506, "Gritou de novo.", "DE NOVO"], [516, 551, "O aperto dobrou.", "DOBROU"], [556, 592, "Trinta operários,", "TRINTA"], [596, 626, "trinta medos,", "30 MEDOS"], [627, 658, "num peito só.", "UM PEITO"], [661, 700, "Ele caiu sentado.", "CAIU"], [707, 769, "Mas então chegou uma coisa quente.", "QUENTE"], [779, 823, "Era o alívio de todos,", "ALÍVIO"], [824, 879, "porque ele tinha parado de gritar.", "PAROU"], [884, 916, "Armando disse:", "ARMANDO"], [916, 941, "desculpa.", "DESCULPA"], [946, 986, "E, pela primeira vez,", "1ª VEZ"], [989, 1075, "a fábrica inteira sentiu o mesmo sorriso.", "SORRISO"]];
+export const overlayAt = (f) => {
+  const p = PH.find(([a, b]) => f >= a && f < b) || null;
+  const mins = (7 * 60 + (f / TOTAL) * 24 * 60) % (24 * 60);
+  const color = f < 345 ? '#ffd23f' : f < 690 ? '#6fb4ff' : '#ffb347';
+  return { mins, text: p ? p[2] : '', key: p ? p[3] : '', color, pop: p ? Math.min(1, (f - p[0]) / 5) : 0 };
+};
