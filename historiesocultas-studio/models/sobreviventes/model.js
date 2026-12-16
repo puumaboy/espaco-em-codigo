@@ -99,7 +99,7 @@ function fundo(ctx, bg, t, cor) {
 
 // ---------- API do modelo ----------
 export function init() {}
-export function draw(ctx, t, scene, st, si, D) {
+function cena(ctx, t, scene, st, si, D) {
   const o = scene.opts, ex = (o.extra || "").split(",").filter(Boolean), has = (k) => ex.some((e) => e.split("@")[0] === k);
   const dur = Math.max(0.5, scene.t1 - scene.t0), p = Math.min(1, st / dur), e = ease(p), cam = o.cam || (si % 2 ? "out" : "in");
   const sx = D.W / 1080, sy = D.H / 1920; ctx.save(); ctx.scale(sx, sy);
@@ -125,5 +125,50 @@ export function draw(ctx, t, scene, st, si, D) {
   if (has("chuva")) chuva(ctx, t, 80, 60);
   for (const r of ex.filter((x) => x.startsWith("raio"))) { const tr = +(r.split("@")[1] || 1); if (st > tr && st < tr + 0.5) { ctx.fillStyle = `rgba(255,255,255,${st < tr + 0.1 ? 0.9 : 0.35 * (1 - (st - tr) / 0.5)})`; ctx.fillRect(-500, -500, 2080, 3000); ctx.beginPath(); ctx.moveTo(620, 0); ctx.lineTo(550, 260); ctx.lineTo(610, 250); ctx.lineTo(530, 560); ctx.lineTo(710, 190); ctx.lineTo(640, 200); ctx.lineTo(730, 0); ctx.closePath(); path(ctx, P.yellow); } }
   vinheteBorda(ctx, o.bg === "tempestade" || o.bg === "riacho" ? 0.55 : 0.3);
+  ctx.restore();
+}
+
+// ================= estilo VINTAGE (mesa de arquivo) =================
+let off = null;
+const PW = 900, PH = 1250, BORD = 40, BOT = 130;
+const hash = (a, b) => R(a * 131 + b * 17 + 5);
+function mesa(ctx, W, H, t) {
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#3b2a1c"); g.addColorStop(1, "#2a1d13"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = "rgba(0,0,0,.18)"; ctx.lineWidth = 3;
+  for (let i = 0; i < 60; i++) { const y = hash(i, 1) * H; ctx.beginPath(); ctx.moveTo(0, y); ctx.bezierCurveTo(W * 0.3, y + hash(i, 2) * 30 - 15, W * 0.7, y + hash(i, 3) * 30 - 15, W, y + hash(i, 4) * 20 - 10); ctx.stroke(); }
+  ctx.strokeStyle = "rgba(255,230,190,.05)"; for (let i = 0; i < 40; i++) { const y = hash(i, 9) * H; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y + 8); ctx.stroke(); }
+}
+function fita(ctx, x, y, rot) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.fillStyle = "rgba(235,222,180,.82)"; ctx.strokeStyle = "rgba(90,70,30,.35)"; ctx.lineWidth = 2; ctx.fillRect(-70, -22, 140, 44); ctx.strokeRect(-70, -22, 140, 44); ctx.restore(); }
+export function draw(ctx, t, scene, st, si, D) {
+  if (D.cfg.estilo !== "vintage") return cena(ctx, t, scene, st, si, { W: D.W, H: D.H });
+  const o = scene.opts, sx = D.W / 1080, sy = D.H / 1920; ctx.save(); ctx.scale(sx, sy);
+  mesa(ctx, 1080, 1920, t);
+  if (!off) { off = document.createElement("canvas"); off.width = PW; off.height = PH; }
+  const g = off.getContext("2d"); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, PW, PH); g.save(); g.beginPath(); g.rect(0, 0, PW, PH); g.clip();
+  g.filter = "sepia(.55) saturate(.72) contrast(1.06) brightness(.97)";
+  g.scale(PW / 1080, PW / 1080); g.translate(0, -((1920 * PW) / 1080 - PH) / (2 * (PW / 1080)));
+  cena(g, t, scene, st, si, { W: 1080, H: 1920 }); g.restore(); g.filter = "none";
+  // papel envelhecido sobre a arte
+  g.fillStyle = "rgba(120,90,40,.18)"; g.fillRect(0, 0, PW, PH);
+  // queda da foto sobre a mesa, depois deriva lenta (zoom/pan da "câmera de mesa")
+  const drop = 1 - ease(st / 0.4), rot = ((hash(si, 7) - 0.5) * 5 + Math.sin(t * 0.4) * 0.4) * Math.PI / 180, z = 0.94 + 0.05 * ease(st / 6) + drop * 0.08;
+  const cx = 540 + Math.sin(t * 0.3 + si) * 8, cy = 740 + drop * -160;
+  ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(z, z);
+  const TW = PW + BORD * 2, TH = PH + BORD + BOT;
+  ctx.shadowColor = "rgba(0,0,0,.6)"; ctx.shadowBlur = 40 * (1 - drop * 0.5); ctx.shadowOffsetY = 18 + drop * 30; ctx.fillStyle = "#efe4c8"; ctx.fillRect(-TW / 2, -TH / 2, TW, TH); ctx.shadowColor = "transparent";
+  ctx.strokeStyle = "rgba(120,95,50,.5)"; ctx.lineWidth = 3; ctx.strokeRect(-TW / 2 + 8, -TH / 2 + 8, TW - 16, TH - 16);
+  ctx.drawImage(off, -PW / 2, -TH / 2 + BORD); ctx.strokeStyle = "#2a1d10"; ctx.lineWidth = 4; ctx.strokeRect(-PW / 2, -TH / 2 + BORD, PW, PH);
+  fita(ctx, -TW / 2 + 60, -TH / 2 + 14, -0.5); fita(ctx, TW / 2 - 60, -TH / 2 + 14, 0.5);
+  // etiqueta de máquina de escrever, digitada (22 caracteres por segundo)
+  const rot_ = (o.rotulo || "").toUpperCase();
+  if (rot_) { const n = Math.max(0, Math.min(rot_.length, Math.floor((st - 0.5) * 22))); ctx.font = `700 ${40}px "Courier New", monospace`; ctx.fillStyle = "#1c1710"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(rot_.slice(0, n) + (n < rot_.length && Math.floor(t * 4) % 2 ? "_" : ""), 0, TH / 2 - BOT / 2 + 4); }
+  // carimbo
+  if (o.carimbo && st > 0.9) { const a = Math.min(1, (st - 0.9) / 0.15), k = 1 + (1 - ease(a)) * 1.2; ctx.save(); ctx.translate(190, 400); ctx.rotate(-0.22); ctx.scale(k, k); ctx.globalAlpha = 0.9 * ease(a); ctx.strokeStyle = "#a82f28"; ctx.fillStyle = "#a82f28"; ctx.lineWidth = 10; ctx.strokeRect(-190, -62, 380, 124); ctx.font = '900 84px Inter'; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(o.carimbo.toUpperCase(), 0, 4); ctx.restore(); }
+  ctx.restore();
+  // grão, riscos de filme e vinheta (função só do quadro)
+  const f = Math.floor(t * 24); ctx.globalAlpha = 0.5; ctx.strokeStyle = "rgba(255,245,220,.25)"; ctx.lineWidth = 2;
+  for (let i = 0; i < 3; i++) if (hash(f, i) > 0.55) { const x = hash(f, i + 11) * 1080; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + hash(f, i + 3) * 10 - 5, 1920); ctx.stroke(); }
+  ctx.globalAlpha = 0.07; ctx.fillStyle = "#fff"; for (let i = 0; i < 90; i++) ctx.fillRect(hash(f, i + 40) * 1080, hash(f, i + 80) * 1920, 3, 3); ctx.globalAlpha = 1;
+  const v = ctx.createRadialGradient(540, 960, 500, 540, 960, 1250); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,.55)"); ctx.fillStyle = v; ctx.fillRect(0, 0, 1080, 1920);
   ctx.restore();
 }
