@@ -16,7 +16,12 @@
 },
 {
 "t": 3.6,
-"text": "cadeira, e sobreviveu",
+"text": "cadeira.",
+"e": 4.48
+},
+{
+"t": 4.48,
+"text": "E sobreviveu.",
 "e": 5.76
 },
 {
@@ -61,12 +66,12 @@
 },
 {
 "t": 15.66,
-"text": "17 anos,",
+"text": "17 anos.",
 "e": 17.22
 },
 {
 "t": 17.22,
-"text": "91, pessoas morrem.",
+"text": "91 pessoas morrem.",
 "e": 19.5
 },
 {
@@ -126,7 +131,7 @@
 },
 {
 "t": 31.26,
-"text": "regra Siga à",
+"text": "regra: siga a",
 "e": 32.72
 },
 {
@@ -141,7 +146,7 @@
 },
 {
 "t": 34.4,
-"text": "a um rio",
+"text": "a um rio,",
 "e": 34.96
 },
 {
