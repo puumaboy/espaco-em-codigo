@@ -106,7 +106,7 @@ function drawTag(t,sp,t0){const G=sp.tag;if(!G)return;const dt=t-t0;const sc=Mat
  ctx.restore&&0;}
 
 
-function drawSub(t){const e=NARR.find(x=>t>=x.t0-.05&&t<=x.t1+.35);if(!e)return;ctx.save();ctx.textAlign='center';ctx.font='900 50px "Liberation Sans","DejaVu Sans",Arial,sans-serif';const ls=wrap(ctx,e.txt,620);const lh=60;let y=H*.80-ls.length*lh/2;ctx.lineJoin='round';ctx.lineWidth=12;ctx.strokeStyle='#0b0713';ctx.fillStyle='#fff';for(const l of ls){ctx.strokeText(l,W/2,y);ctx.fillText(l,W/2,y);y+=lh;}ctx.restore();}
+function drawSub(t){const e=[...NARR].reverse().find(x=>t>=x.t0-.05&&t<=x.t1+.35);if(!e)return;ctx.save();ctx.textAlign='center';ctx.font='900 50px "Liberation Sans","DejaVu Sans",Arial,sans-serif';const ls=wrap(ctx,e.txt,620);const lh=60;let y=H*.80-ls.length*lh/2;ctx.lineJoin='round';ctx.lineWidth=12;ctx.strokeStyle='#0b0713';ctx.fillStyle='#fff';for(const l of ls){ctx.strokeText(l,W/2,y);ctx.fillText(l,W/2,y);y+=lh;}ctx.restore();}
 
 function drawThink(t,sp,t0){if(!sp.think)return;const dt=t-t0-(sp.thinkAt||0);if(dt<0)return;const cid=sp.thinkWho||CAIOS.find(k=>actors[k].root.visible);if(!cid)return;const A=actors[cid]||animals[cid];const hp=new THREE.Vector3();A.J.head.getWorldPosition(hp);hp.y+=(A.bubY!=null?A.bubY:.75);hp.project(cam);let x=(hp.x*.5+.5)*W,y=(-hp.y*.5+.5)*H;
  const s=Math.min(1,dt*7);const pop=s<1?(1.25-.25*s)*s:1+Math.sin(dt*6)*.02;ctx.save();ctx.font='900 64px "Liberation Sans","DejaVu Sans",Arial,sans-serif';const ls=wrap(ctx,sp.think,560);const lh=72;const bw=Math.max(...ls.map(l=>ctx.measureText(l).width))+70,bh=ls.length*lh+44;

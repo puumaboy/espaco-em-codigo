@@ -3,7 +3,7 @@ P=json.load(open('/home/user/shorts/ep06/work_user/phrases.json'))
 ph=P['phrases'];DUR=P['duration']
 # cena:pose_armando:pose_lucio:tipo:texto  (lucio '-' = ausente)
 SEG=[
- ('f','idle','-','f','24 HORAS'),
+ ('f','idle','-','b','24 HORAS'),
  ('f','idle','-','b','SENTIA TUDO'),
  ('f','talk','-','b','SEU ARMANDO'),
  ('f','think','-','b','CHEFE'),
@@ -29,7 +29,7 @@ SEG=[
 assert len(ph)==len(SEG),(len(ph),len(SEG))
 GR='#4cd37b';RD='#ff5a4a';YL='#ffd23f'
 WORK=['ex1','ex2','ex4','ex6','ex7','ex3']
-WPOS=[(-1.7,-.5),(1.6,-.5),(-2.5,-1.2),(2.5,-1.2),(-.9,-1.6),(.9,-1.6)]
+WPOS=[(-1.5,-.4),(1.5,-.4),(-2.5,-1.0),(2.5,-1.0),(-.6,-1.5),(.6,-1.5)]
 TL=[];BE=[];n=len(SEG)
 for i,(sc,pa,pl,kind,text) in enumerate(SEG):
     x=ph[i];t1=ph[i+1]['s'] if i+1<n else DUR
@@ -37,10 +37,10 @@ for i,(sc,pa,pl,kind,text) in enumerate(SEG):
     a={'armando':[0,.5,0,pa]}
     if pl!='-':a={'armando':[-.55,.5,25,pa],'lucio':[.55,.5,-25,pl]}
     # operários aparecem de 'trinta operários' em diante
-    if 11<=i<=14:
-        a={'armando':[0,.3,0,pa]}
-        for k,w in enumerate(WORK[:min(6,2+(i-11)*2)]):a[w]=[WPOS[k][0],WPOS[k][1],0,'idle']
-    b=dict(s='fabrica',noex=True,clk=clk,a=a,f=[0,1.0,.5],cam0=[6,0,1,0][i%4],zoom=[1.2,1.0,1.1,1.0][i%4])
+    if 10<=i<=14:
+        a={'armando':[0,.7,0,pa]}
+        for k,w in enumerate(WORK[:min(6,2+(i-10)*2)]):a[w]=[WPOS[k][0],WPOS[k][1],0,'idle']
+    b=dict(s='fabrica',noex=True,clk=clk,a=a,f=[0,1.0,.5],cam0=(6 if i in (0,7,8,14,16,21) else [0,1,2,0][i%4]),zoom=(1.2 if i in (0,7,8,14,16,21) else 1.0))
     if 5<=i<=14:b['night']=False
     if kind=='b':b['bigcap']=text
     elif kind=='f':b['flash']=True;b['bigcap']=text
