@@ -1,0 +1,2 @@
+{ "name": "historiesocultas-studio", "private": true, "type": "module",
+  "dependencies": { "playwright": "*", "@fontsource/inter": "*", "@fontsource/poppins": "*", "@fontsource/playfair-display": "*", "@fontsource/abril-fatface": "*", "three": "0.160.0" } }
