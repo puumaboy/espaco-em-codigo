@@ -6,7 +6,7 @@ for (let i = 0; i < args.length; i++) if (args[i].startsWith("--")) { const nx =
 const W = +a.w || 1080, H = +a.h || 1920, FPS = 30, INTRO = a.intro !== undefined ? +a.intro : 3, OUT = path.resolve(a.out);
 const data = JSON.parse(fs.readFileSync(a.data, "utf8")); const cfgFile = path.join(root, "models", a.model, "config.json");
 const cfg = { ...(fs.existsSync(cfgFile) ? JSON.parse(fs.readFileSync(cfgFile, "utf8")) : {}), longo: !!a.longo };
-const MIME = { ".html": "text/html", ".js": "text/javascript", ".woff2": "font/woff2", ".json": "application/json" };
+const MIME = { ".html": "text/html", ".js": "text/javascript", ".woff2": "font/woff2", ".json": "application/json", ".jpg": "image/jpeg", ".png": "image/png" };
 const srv = http.createServer((q, r) => {
   const f = path.join(root, decodeURIComponent(q.url.split("?")[0]));
   if (!f.startsWith(root) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
