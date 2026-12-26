@@ -21,7 +21,7 @@ const grad = (ctx, a, b, c) => { const g = ctx.createLinearGradient(0, -400, 0, 
 
 // ---------- boneco: cabeça redonda, corpo simples ----------
 function boneco(ctx, o) {
-  const { x, y, s = 1, rot = 0, t = 0, acao = "parado", humor = "calmo", skin = P.skin, hair = P.hair, shirt = P.cream, pants = "#35466e", cabelo = "longo", seed = 0, riscos = false } = o;
+  const { x, y, s = 1, rot = 0, t = 0, acao = "parado", humor = "calmo", skin = P.skin, hair = P.hair, shirt = P.cream, pants = "#35466e", cabelo = "longo", seed = 0, riscos = false, semrosto = false } = o;
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
   const sw = Math.sin(t * 9 + seed), bob = acao === "anda" || acao === "corre" ? Math.abs(Math.sin(t * (acao === "corre" ? 12 : 7))) * -14 : Math.sin(t * 2.2 + seed) * 4;
   ctx.translate(0, bob);
@@ -38,6 +38,7 @@ function boneco(ctx, o) {
   circ(ctx, 0, 0, 118, skin);
   // franja / cabelo na frente
   ctx.beginPath(); ctx.arc(0, 0, 122, Math.PI * 1.05, Math.PI * 1.95); ctx.quadraticCurveTo(40, -70, -20, -50); ctx.quadraticCurveTo(-80, -40, -118, 0); path(ctx, hair);
+  if (semrosto) { ctx.restore(); return; }
   // olhos (piscam em tempo fixo)
   const blink = (t * 1000 + seed * 700) % 3400 < 130, ey = 6, ex = 44;
   const big = humor === "medo" || humor === "surpreso" ? 1.35 : 1;
@@ -119,7 +120,7 @@ function cena(ctx, t, scene, st, si, D) {
   else if (acao === "deitado") { assento(ctx, 300, 1480, 2.2, -0.08); assento(ctx, 560, 1500, 2.2, 0.2); kids.push({ x: 700, y: 1050, s: 1.0, rot: 1.35 }); }
   else if (acao === "anda") kids.push({ x: 540, y: 700, s: 1.15, rot: Math.sin(t * 3.5) * 0.04 });
   else if (o.acao || o.humor || o.n) for (let i = 0; i < n; i++) kids.push({ x: n === 1 ? cx : 220 + (i * 640) / Math.max(1, n - 1), y: n === 1 ? cy : 900, s: n === 1 ? sc : 0.85, rot: 0, seed: i * 2 + 1 });
-  for (const [i, k] of kids.entries()) boneco(ctx, { ...k, t, acao: acao === "cai" ? "cai" : acao, humor, seed: k.seed || 0, riscos: o.riscos === "1", ...(i === 1 ? { shirt: "#e87d6a", hair: "#2a2018", skin: "#c98b66" } : i === 2 ? { shirt: "#2c8f93", hair: "#8a5a2b" } : {}), cabelo: i === 0 ? "longo" : "curto" });
+  for (const [i, k] of kids.entries()) boneco(ctx, { ...k, t, acao: acao === "cai" ? "cai" : acao, humor, seed: k.seed || 0, riscos: o.riscos === "1", semrosto: o.semrosto === "1", ...(i === 1 ? { shirt: "#e87d6a", hair: "#2a2018", skin: "#c98b66" } : i === 2 ? { shirt: "#2c8f93", hair: "#8a5a2b" } : {}), cabelo: i === 0 ? "longo" : "curto" });
   if (has("morcego")) morcego(ctx, 780, 1180 + Math.sin(t * 2) * 16, 0.8, t);
   if (has("velocidade")) velocidade(ctx, t);
   if (has("chuva")) chuva(ctx, t, 80, 60);
@@ -161,9 +162,9 @@ export function draw(ctx, t, scene, st, si, D) {
   fita(ctx, -TW / 2 + 60, -TH / 2 + 14, -0.5); fita(ctx, TW / 2 - 60, -TH / 2 + 14, 0.5);
   // etiqueta de máquina de escrever, digitada (22 caracteres por segundo)
   const rot_ = (o.rotulo || "").toUpperCase();
-  if (rot_) { const n = Math.max(0, Math.min(rot_.length, Math.floor((st - 0.5) * 22))); ctx.font = `700 ${40}px "Courier New", monospace`; ctx.fillStyle = "#1c1710"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(rot_.slice(0, n) + (n < rot_.length && Math.floor(t * 4) % 2 ? "_" : ""), 0, TH / 2 - BOT / 2 + 4); }
+  if (rot_) { const n = Math.max(0, Math.min(rot_.length, Math.floor((st - 0.5) * 22))); let lf_ = 40; ctx.font = `700 ${lf_}px "Courier New", monospace`; while (ctx.measureText(rot_).width > PW - 40 && lf_ > 20) { lf_ -= 2; ctx.font = `700 ${lf_}px "Courier New", monospace`; } ctx.fillStyle = "#1c1710"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(rot_.slice(0, n) + (n < rot_.length && Math.floor(t * 4) % 2 ? "_" : ""), 0, TH / 2 - BOT / 2 + 4); }
   // carimbo
-  if (o.carimbo && st > 0.9) { const a = Math.min(1, (st - 0.9) / 0.15), k = 1 + (1 - ease(a)) * 1.2; ctx.save(); ctx.translate(190, 400); ctx.rotate(-0.22); ctx.scale(k, k); ctx.globalAlpha = 0.9 * ease(a); ctx.strokeStyle = "#a82f28"; ctx.fillStyle = "#a82f28"; ctx.lineWidth = 10; ctx.strokeRect(-190, -62, 380, 124); ctx.font = '900 84px Inter'; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(o.carimbo.toUpperCase(), 0, 4); ctx.restore(); }
+  if (o.carimbo && st > 0.9) { const a = Math.min(1, (st - 0.9) / 0.15), k = 1 + (1 - ease(a)) * 1.2; ctx.save(); ctx.translate(190, 400); ctx.rotate(-0.22); ctx.scale(k, k); ctx.globalAlpha = 0.9 * ease(a); ctx.strokeStyle = "#a82f28"; ctx.fillStyle = "#a82f28"; ctx.lineWidth = 10; const ct = o.carimbo.toUpperCase(); let cf = 84; ctx.font = `900 ${cf}px Inter`; while (ctx.measureText(ct).width > 640 && cf > 30) { cf -= 4; ctx.font = `900 ${cf}px Inter`; } const cw = ctx.measureText(ct).width + 60; ctx.strokeRect(-cw / 2, -cf * 0.74, cw, cf * 1.48); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(ct, 0, cf * 0.05); ctx.restore(); }
   ctx.restore();
   // grão, riscos de filme e vinheta (função só do quadro)
   const f = Math.floor(t * 24); ctx.globalAlpha = 0.5; ctx.strokeStyle = "rgba(255,245,220,.25)"; ctx.lineWidth = 2;
