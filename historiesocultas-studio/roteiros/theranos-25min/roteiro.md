@@ -61,7 +61,7 @@ fonte: Lei CLIA, 1988 (Centers for Medicare & Medicaid Services). Papel da FDA e
 Os exames criados e feitos dentro de um único laboratório, chamados testes desenvolvidos pelo próprio laboratório, ficavam, na prática, fora da aprovação prévia da FDA. A Theranos usou esse caminho. Ela oferecia os exames pelo seu próprio laboratório e não precisou provar a ninguém de fora que o Edison funcionava. A cobrança só veio depois, quando inspetores federais olharam o laboratório de perto. Até lá, a empresa mostrava o que queria mostrar.
 fonte: Reportagens da época sobre testes desenvolvidos em laboratório (LDT) e a Theranos; inspeção federal do laboratório de Newark, Califórnia, em dois mil e quinze. [CONFIRMAR: tom exato sobre a FDA: tinha poder de fiscalizar mas, na prática, não exigia aprovação prévia desses testes.]
 
-## cena: ciencia | foto=laboratorio,documentos | rotulo=Poucas gotas, muito risco / Revistas científicas / Segredo industrial | carimbo=Sem dados públicos | cam=out
+## cena: ciencia | foto=laboratorio,microscopio | rotulo=Poucas gotas, muito risco / Revistas científicas / Segredo industrial | carimbo=Sem dados públicos | cam=out
 Fazer dezenas de exames diferentes com poucas gotas de sangue é um desafio científico enorme. Quantidades tão pequenas aumentam o risco de erro, e cada tipo de teste exige uma química própria. Cientistas de fora desconfiavam e queriam ver resultados publicados em revistas científicas. Esses dados quase nunca apareceram. A empresa dizia que os métodos eram segredo industrial. E, num mercado que não conferia, o segredo funcionava como escudo.
 fonte: reportagens do WSJ e da Fortune. [CONFIRMAR a ausência de artigos revisados por pares]
 
@@ -131,7 +131,7 @@ fonte: Bad Blood, John Carreyrou. [CONFIRMAR: vigilância de ex-funcionários po
 Dentro do laboratório, dois jovens viam outra história. Tyler Shultz, neto de George Shultz, entrou em dois mil e treze e concluiu que o Edison que ele via simplesmente não funcionava. Erika Cheung, recém-saída da faculdade, via os aparelhos falharem e os dados serem escolhidos a dedo. Em dois mil e catorze, Shultz escreveu a reguladores de saúde do estado de Nova York, descrevendo práticas duvidosas no laboratório.
 fonte: CBS News, 60 Minutes
 
-## cena: pressao | foto=corredor_noite,documentos | rotulo=Pressão / Advogados / Silêncio | carimbo=Ameaça | cam=in
+## cena: pressao | foto=corredor_noite,carta_envelope,destruidor_papel | rotulo=Pressão / Advogados / Silêncio | carimbo=Ameaça | cam=in
 Os dois pagaram um preço por falar. Segundo reportagens e relatos dos próprios denunciantes, a empresa respondeu com ameaças legais, e Shultz chegou a ter conflito até com o avô, que acreditava na companhia. Cheung deixou a Theranos e acabou procurando as autoridades de saúde por conta própria. É um padrão conhecido em casos de fraude: quem enxerga o problema de perto sofre mais pressão do que quem está longe.
 fonte: CBS News e 60 Minutes. [CONFIRMAR o conflito familiar e os detalhes das ameaças com a reportagem]
 
@@ -147,7 +147,7 @@ fonte: WSJ e Fortune (outubro de 2015)
 
 # CAPÍTULO 10 · A QUEDA
 
-## cena: queda | foto=laudos_anulados,laboratorio,documentos | rotulo=Dois mil e dezesseis / Resultados anulados / Walgreens rompe | carimbo=Resultados anulados | cam=out
+## cena: queda | foto=laudos_anulados,laboratorio,centrifuga | rotulo=Dois mil e dezesseis / Resultados anulados / Walgreens rompe | carimbo=Resultados anulados | cam=out
 A empresa contestou a reportagem. Mas as inspeções federais encontraram dados em que, segundo o repórter, o Edison falhava nos controles de qualidade em mais de trinta por cento das vezes. Em dois mil e dezesseis, a Theranos anulou dois anos de resultados do Edison. A Walgreens rompeu a parceria. E Sunny Balwani, presidente da empresa e ex-namorado dela, deixou o cargo.
 fonte: WSJ (2015-2016); Fortune (2016). [CONFIRMAR os 30 por cento e a data da saída de Balwani, maio de 2016]
 
@@ -161,13 +161,13 @@ fonte: Cobertura do caso; anulação de resultados em dois mil e dezesseis. [CON
 No julgamento, pacientes contaram o que viveram. Uma delas disse ter recebido um resultado que indicava perda de gravidez, algo que depois um exame de outro laboratório não confirmou. Outros relataram valores muito diferentes dos de laboratórios tradicionais. Em dois mil e dezessete, a Theranos fez um acordo com o estado do Arizona e devolveu dinheiro a pacientes. Mesmo assim, o júri absolveu Holmes das acusações ligadas a pacientes, e essa parte do caso ficou sem condenação.
 fonte: Testemunhos de pacientes no julgamento; acordo com a procuradoria do Arizona em dois mil e dezessete. [CONFIRMAR: relato da paciente sobre perda de gravidez (nome e detalhes); valor do acordo com o Arizona (cerca de quatro milhões e seiscentos mil dólares).]
 
-## cena: proibicao | foto=documentos,fachada_tribunal | rotulo=Autoridades de saúde / Dois anos sem laboratório | carimbo=Proibida | cam=in
+## cena: proibicao | foto=laudos_anulados,fachada_tribunal,sala_espera | rotulo=Autoridades de saúde / Dois anos sem laboratório | carimbo=Proibida | cam=in
 As autoridades de saúde dos Estados Unidos, que fiscalizam os laboratórios clínicos, concluíram que havia problemas graves e proibiram Holmes de operar um laboratório por dois anos. Para uma empresa que dizia revolucionar os exames de sangue, era o fim de um modelo de negócio. Os pacientes que fizeram os exames, e os médicos que confiaram nos resultados, ficaram com uma dúvida difícil: quais daqueles números eram de verdade?
 fonte: Fortune (2016); AP
 
 # CAPÍTULO 11 · A JUSTIÇA
 
-## cena: sec | foto=fachada_tribunal,documentos | rotulo=SEC, março de 2018 / Quinhentos mil dólares / Dez anos de proibição | carimbo=Acordo | cam=dir
+## cena: sec | foto=fachada_tribunal,pilha_contratos,cheque_e_contrato | rotulo=SEC, março de 2018 / Quinhentos mil dólares / Dez anos de proibição | carimbo=Acordo | cam=dir
 Em março de dois mil e dezoito, a SEC, órgão que fiscaliza o mercado de capitais americano, acusou Holmes de uma fraude elaborada e de vários anos. Num acordo, sem admitir nem negar as acusações, ela pagou uma multa de quinhentos mil dólares, abriu mão do controle da empresa e ficou proibida de ser diretora ou executiva de uma companhia de capital aberto por dez anos.
 fonte: SEC, comunicado de 14 de março de 2018
 
@@ -181,7 +181,7 @@ fonte: AP e ABC News. [CONFIRMAR a data da dissolução e da acusação criminal
 O julgamento aconteceu em San Jose, na Califórnia, e durou meses. Holmes enfrentou onze acusações de fraude: duas de conspiração e nove de fraude eletrônica, algumas ligadas a investidores e outras a pacientes. Ela decidiu depor em sua própria defesa. Os promotores mostraram documentos, mensagens e testemunhas, incluindo ex-funcionários e investidores, para sustentar que ela sabia que o aparelho não funcionava como dizia.
 fonte: NPR e AP (2021-2022). [CONFIRMAR o número de acusações por tipo]
 
-## cena: veredito | foto=juri_vazio,tribunal,documentos | rotulo=Janeiro de 2022 / Quatro culpadas / Quatro inocentes / Três sem acordo | carimbo=Culpada | cam=in
+## cena: veredito | foto=juri_vazio,tribunal,martelo | rotulo=Janeiro de 2022 / Quatro culpadas / Quatro inocentes / Três sem acordo | carimbo=Culpada | cam=in
 Em janeiro de dois mil e vinte e dois, o júri condenou Holmes por quatro das onze acusações: uma de conspiração e três de fraude eletrônica, todas ligadas a enganar investidores. Em quatro acusações, ela foi absolvida, as ligadas a fraude contra pacientes. Nas outras três, os jurados não chegaram a um acordo. Para os jurados, ela estava distante demais dos pacientes. Já os investidores, não.
 fonte: NPR, 3 de janeiro de 2022
 
@@ -229,17 +229,19 @@ fonte: HBO; Hulu; Emmys. [CONFIRMAR os anos e o prêmio]
 Vista de longe, a história cabe em poucas datas. Dois mil e três, Holmes funda a empresa. Dois mil e sete, nasce o Edison. Dois mil e treze, a parceria com a Walgreens. Dois mil e catorze, a capa da Fortune e a avaliação de nove bilhões. Dois mil e quinze, a reportagem do Wall Street Journal. Dois mil e dezesseis, os resultados anulados e o rompimento. Dois mil e dezoito, a SEC e o fim da empresa. Dois mil e vinte e dois, o veredito e a sentença. Dois mil e vinte e três, a prisão.
 fonte: Cronologia consolidada dos capítulos anteriores do próprio roteiro.
 
-## cena: documentario | foto=laboratorio,silhueta | rotulo=You Can See Everything, 2026 / Nathan Fielder e Lance Oppenheim | carimbo=Documentário | cam=in
-Em dois mil e vinte e seis, chegou ao cinema You Can See Everything, documentário da A24 dirigido por Nathan Fielder e Lance Oppenheim. Segundo a imprensa, o filme acompanha Holmes e o companheiro, Billy Evans, e os filhos do casal, nas semanas antes da prisão. O próprio Fielder manteve contato com eles nos anos seguintes. E o filme fica rondando uma questão incômoda: o que dizem de nós as histórias que contamos sobre nós mesmos?
-fonte: Screen Daily; NPR; ABC News (2026). Não citar falas do filme sem conferir.
-
 # CAPÍTULO 15 · O QUE FICA
 
-## cena: licao1 | foto=gota,documentos | rotulo=Prova / Promessa | carimbo=Prova | cam=out
+## cena: licao1 | foto=gota,microscopio | rotulo=Prova / Promessa | carimbo=Prova | cam=out
 O que a Theranos deixa como lição? A primeira é simples: uma promessa não é uma prova. O aparelho nunca foi mostrado de verdade a quem decidia sobre o dinheiro, sobre as parcerias ou sobre a saúde de pacientes. Quando a conversa foi trocada por sigilo, o questionamento ficou sem lugar. E o sigilo, no caso, não protegia uma invenção. Protegia a ausência dela.
 
 ## cena: licao2 | foto=jornal,silhueta | rotulo=Quem perguntou? / Quem deveria ter perguntado? | carimbo=Pergunta | cam=in
 A segunda lição é sobre quem deveria ter perguntado. Investidores, parceiros, conselheiros e a imprensa viam o mesmo sinal: gente de prestígio ao redor. Cada um achava que alguém, em algum lugar, já tinha conferido. No fim, quem rompeu o silêncio foram dois jovens funcionários e um repórter. Gente que olhou o que ninguém queria olhar. A Theranos nunca teve um aparelho que fizesse o que prometeu. Teve uma história perfeita, nomes famosos e gente demais disposta a acreditar.
 
-## cena: fecho | foto=silhueta,aparelho | rotulo=Nove bilhões de dólares em confiança / Quem confere? | carimbo=Fraude | cam=in
+## cena: fecho | foto=silhueta,aparelho | rotulo=Nove bilhões em confiança / Quem confere? | carimbo=Fraude | cam=in
 Foi isso que valeu nove bilhões de dólares. E é por isso que o caso continua sendo contado: não pelo aparelho que falhou, mas pela confiança que foi vendida no lugar dele. Hoje, outras empresas prometem outras revoluções, com outras histórias perfeitas e outros nomes famosos ao redor. A questão é a mesma de sempre: quem vai ser o primeiro a pedir para ver funcionando?
+
+# PÓS-CRÉDITO
+
+## cena: poscredito | foto=laboratorio,silhueta,palco_vazio | rotulo=Pós-crédito / You Can See Everything, 2026 / Nathan Fielder e Lance Oppenheim | carimbo=Pós-crédito | cam=in
+Em dois mil e vinte e seis, chegou ao cinema You Can See Everything, documentário da A24 dirigido por Nathan Fielder e Lance Oppenheim. Segundo a imprensa, o filme acompanha Holmes e o companheiro, Billy Evans, e os filhos do casal, nas semanas antes da prisão. O próprio Fielder manteve contato com eles nos anos seguintes. E o filme fica rondando uma questão incômoda: o que dizem de nós as histórias que contamos sobre nós mesmos?
+fonte: Screen Daily; NPR; ABC News (2026). Não citar falas do filme sem conferir.
