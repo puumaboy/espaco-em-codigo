@@ -61,7 +61,7 @@ Máquina de render: 4 CPUs, sem GPU. Estimativa (não medida) para 25 min: cerca
 
 - **16 recebidas e aprovadas** (laboratório, gota de sangue, aparelho, tubos, escritório, farmácia, supermercado, sala de conselho, silhueta, jornal, documentos, corredor à noite, tribunal, fachada do tribunal, corredor e cela de prisão). Reduzidas para 1920×1080; moldura branca da foto do supermercado cortada.
 - Observação: o jornal (`06`) tem texto borrado, mas algumas palavras saem legíveis ("WASHINGTON", "LONDON"). É genérico, mas vale conferir.
-- **24 prompts novos enviados** (nº 17 a 40: quarto universitário, campus, garagem de startup, quadro branco, microscópio, centrífuga, pipetas, corredor de farmácia, fachada de supermercado, contrato, dinheiro, palco, gráfico no notebook, estacionamento, envelope, triturador, pilha de contratos, laudos anulados, sala de espera, mesa de provas, júri vazio, martelo, escadaria à noite, presídio por fora). Aguardando o usuário gerar e enviar. Estilo: prefixo "vintage archival photograph…, 16:9, no text, no logos, no faces".
+- **25 imagens novas (17–41) recebidas e salvas.** Cobrem quarto, campus, garagem, quadro branco, microscópio, centrífuga, pipetas, farmácia, supermercado, contrato, dinheiro, palco, gráfico, estacionamento, envelope, triturador, laudos anulados, sala de espera, provas, júri, martelo, escadaria e presídio. Total: 41 fotos.
 
 ## 7. Pendências (ordem sugerida)
 
