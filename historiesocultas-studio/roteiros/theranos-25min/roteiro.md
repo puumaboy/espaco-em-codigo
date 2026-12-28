@@ -17,11 +17,11 @@ Para entender por que isso parecia genial, lembre como funciona um exame de sang
 
 # CAPÍTULO 2 · A FUNDADORA
 
-## cena: fundadora | foto=campus,quarto_universitario,escritorio | rotulo=Stanford, 2003 / Real-Time Cures | carimbo=Aos dezenove anos | cam=out
+## cena: fundadora | foto=campus,quarto_universitario,escritorio | rotulo=Stanford, 2003 / Real-Time Cures | carimbo=Aos dezenove anos | cam=out | pessoa=holmes
 Em dois mil e três, Elizabeth Holmes tinha dezenove anos quando largou Stanford para abrir uma empresa. A primeira versão se chamava Real-Time Cures, e depois virou Theranos. A ideia era simples e irresistível: exames de sangue mais baratos, sem agulhas grandes, com poucas gotas. Ninguém gosta de agulha. E era difícil duvidar de uma jovem que dizia estar ali para salvar vidas.
 fonte: Fortune, cronologia (2015); reportagens do WSJ
 
-## cena: imagem | foto=silhueta,escritorio | rotulo=Gola alta preta / Uma visionária | carimbo=Imagem | cam=in
+## cena: imagem | foto=silhueta,escritorio | rotulo=Gola alta preta / Uma visionária | carimbo=Imagem | cam=in | pessoa=holmes
 Holmes estudava engenharia química. Segundo as reportagens da época, ela passou a se vestir sempre de gola alta preta, o figurino associado a Steve Jobs, e a falar o tempo todo em mudar o mundo. Era também uma imagem. No Vale do Silício, onde investidores apostam tanto em pessoas quanto em produtos, uma jovem visionária valia quase tanto quanto um produto pronto. E ela sabia contar essa história muito bem.
 fonte: Fortune (2014 e 2016); reportagens do WSJ. [CONFIRMAR a menção a Jobs com a matéria da Fortune de 2016]
 
@@ -33,7 +33,7 @@ fonte: Fortune, cronologia (2015); WSJ (2015). [CONFIRMAR os números 240 e 15 c
 
 # CAPÍTULO 2B · OS PRIMEIROS APOIOS
 
-## cena: origens | foto=campus,quarto_universitario,quadro_branco | rotulo=Stanford / Professor de engenharia / Primeiro apoio | carimbo=Os primeiros apoios | cam=dir
+## cena: origens | foto=campus,quarto_universitario,quadro_branco | rotulo=Stanford / Professor de engenharia / Primeiro apoio | carimbo=Os primeiros apoios | cam=dir | pessoa=holmes
 Holmes não começou sozinha. Em Stanford, ela trabalhou com um professor de engenharia química, Channing Robertson, que depois entrou no conselho da empresa e deu à jovem fundadora a credibilidade de um nome acadêmico. Os primeiros investidores também eram gente próxima: amigos da família e conhecidos do meio de tecnologia, que apostaram numa estudante com uma ideia ousada.
 fonte: Reportagens de perfil (Fortune, New Yorker, Wall Street Journal) e livro Bad Blood. [CONFIRMAR: Channing Robertson como professor e membro do conselho; primeiros investidores ligados à família, como Tim Draper.]
 
@@ -67,7 +67,7 @@ fonte: reportagens do WSJ e da Fortune. [CONFIRMAR a ausência de artigos revisa
 
 # CAPÍTULO 4 · O CENTRO DE COMANDO
 
-## cena: balwani | foto=silhueta,escritorio | rotulo=Sunny Balwani, 2009 / Presidente e diretor de operações | carimbo=Poder concentrado | cam=dir
+## cena: balwani | foto=silhueta,escritorio | rotulo=Sunny Balwani, 2009 / Presidente e diretor de operações | carimbo=Poder concentrado | cam=dir | pessoa=holmes,balwani
 Em dois mil e nove, entrou na empresa Ramesh Balwani, chamado de Sunny, empresário que já tinha trabalhado com tecnologia. Ele virou presidente e diretor de operações, e também era companheiro de Holmes. Segundo reportagens e testemunhos, os dois formavam o centro de comando da Theranos, com pouco espaço para discordar. Funcionários que levantavam dúvidas, dizem ex-funcionários, eram afastados ou demitidos, e muitos assinavam acordos de confidencialidade.
 fonte: WSJ (2015); julgamento de Holmes (2021). [CONFIRMAR o ano de entrada de Balwani]
 
@@ -83,7 +83,7 @@ fonte: Fortune, cronologia (2015). [CONFIRMAR os estados com a cronologia]
 
 # CAPÍTULO 6B · FINJA ATÉ CONSEGUIR
 
-## cena: cultura | foto=garagem_startup,quadro_branco,palco_vazio | rotulo=Finja até conseguir / Vale do Silício / Demonstração | carimbo=Fake it till you make it | cam=out
+## cena: cultura | foto=garagem_startup,quadro_branco,palco_vazio | rotulo=Finja até conseguir / Vale do Silício / Demonstração | carimbo=Fake it till you make it | cam=out | pessoa=holmes
 No Vale do Silício existe uma frase famosa: finja até conseguir. Em inglês, fake it till you make it. A ideia é que uma startup mostre um futuro que ainda não existe, para atrair gente, dinheiro e tempo para construí-lo. Quase toda empresa de tecnologia exagera um pouco numa apresentação. Só que existe uma linha entre vender uma visão e afirmar um fato que não é verdade.
 fonte: Expressão corrente na cultura de startups; discussão da linha entre promessa e fraude no julgamento (cobertura da imprensa dos Estados Unidos).
 
@@ -97,7 +97,7 @@ fonte: Veredito de janeiro de dois mil e vinte e dois (quatro condenações por 
 
 # CAPÍTULO 6 · O CONSELHO E A CAPA
 
-## cena: conselho | foto=sala_conselho,escritorio | rotulo=Conselho de prestígio / Kissinger e Shultz / Conselho médico | carimbo=Nomes famosos | cam=dir
+## cena: conselho | foto=sala_conselho,escritorio | rotulo=Conselho de prestígio / Kissinger e Shultz / Conselho médico | carimbo=Nomes famosos | cam=dir | pessoa=investidor,investidor,investidor
 Para parecer confiável, Holmes montou um conselho com nomes de prestígio. Henry Kissinger, ex-secretário de Estado, e George Shultz, ex-secretário de Estado e do Tesouro, estavam entre eles. Mais tarde, depois das críticas, a empresa reorganizou a estrutura e levou esses nomes para um conselho consultivo, enquanto criava um conselho médico. Segundo críticos, o problema era que o conselho original tinha poucos especialistas em medicina e em laboratórios. Prestígio político não substitui prova científica.
 fonte: Fortune, cronologia (2015)
 
@@ -107,7 +107,7 @@ fonte: Fortune (junho de 2014; Parloff, "How Theranos misled me", 2016)
 
 # CAPÍTULO 7 · NOVE BILHÕES
 
-## cena: ascensao | foto=silhueta,escritorio | rotulo=Nove bilhões de dólares / O próximo Steve Jobs | carimbo=A mais jovem | cam=in
+## cena: ascensao | foto=silhueta,escritorio | rotulo=Nove bilhões de dólares / O próximo Steve Jobs | carimbo=A mais jovem | cam=in | pessoa=holmes
 Em dois mil e catorze, a Theranos foi avaliada em nove bilhões de dólares, e Holmes virou a mais jovem bilionária a ter feito a própria fortuna, segundo as listas da época. O Vale do Silício adora essas histórias: uma jovem, uma ideia, um produto que muda a vida das pessoas. Era uma narrativa quase perfeita. E uma narrativa perfeita é exatamente o que faz as pessoas pararem de pedir números.
 fonte: Fortune (2014); WSJ (2015)
 
@@ -117,7 +117,7 @@ fonte: WSJ (2015); julgamento de Holmes (2021)
 
 # CAPÍTULO 7B · O MURO DE ADVOGADOS
 
-## cena: muro | foto=pilha_contratos,cheque_e_contrato,carta_envelope | rotulo=Acordos de confidencialidade / Advogados / O muro | carimbo=Silêncio | cam=in
+## cena: muro | foto=pilha_contratos,cheque_e_contrato,carta_envelope | rotulo=Acordos de confidencialidade / Advogados / O muro | carimbo=Silêncio | cam=in | pessoa=advogado
 Quando alguém fazia perguntas, a Theranos tinha uma resposta pronta: advogados. Funcionários assinavam acordos de confidencialidade rígidos. Ex-funcionários e jornalistas recebiam cartas ameaçando processos. A empresa contratou um escritório de prestígio, liderado por David Boies, um dos advogados mais conhecidos do país, que também chegou a integrar o conselho da companhia.
 fonte: Reportagens do Wall Street Journal e livro Bad Blood (John Carreyrou, dois mil e dezoito). [CONFIRMAR: Boies Schiller como assessor jurídico da Theranos; Boies no conselho.]
 
@@ -127,37 +127,37 @@ fonte: Bad Blood, John Carreyrou. [CONFIRMAR: vigilância de ex-funcionários po
 
 # CAPÍTULO 8 · OS DENUNCIANTES
 
-## cena: laboratorio | foto=corredor_noite,laboratorio | rotulo=Tyler Shultz / Erika Cheung / Alerta | carimbo=Alerta | cam=tremor
+## cena: laboratorio | foto=corredor_noite,laboratorio | rotulo=Tyler Shultz / Erika Cheung / Alerta | carimbo=Alerta | cam=tremor | pessoa=shultz,cheung
 Dentro do laboratório, dois jovens viam outra história. Tyler Shultz, neto de George Shultz, entrou em dois mil e treze e concluiu que o Edison que ele via simplesmente não funcionava. Erika Cheung, recém-saída da faculdade, via os aparelhos falharem e os dados serem escolhidos a dedo. Em dois mil e catorze, Shultz escreveu a reguladores de saúde do estado de Nova York, descrevendo práticas duvidosas no laboratório.
 fonte: CBS News, 60 Minutes
 
-## cena: pressao | foto=corredor_noite,carta_envelope,destruidor_papel | rotulo=Pressão / Advogados / Silêncio | carimbo=Ameaça | cam=in
+## cena: pressao | foto=corredor_noite,carta_envelope,destruidor_papel | rotulo=Pressão / Advogados / Silêncio | carimbo=Ameaça | cam=in | pessoa=advogado
 Os dois pagaram um preço por falar. Segundo reportagens e relatos dos próprios denunciantes, a empresa respondeu com ameaças legais, e Shultz chegou a ter conflito até com o avô, que acreditava na companhia. Cheung deixou a Theranos e acabou procurando as autoridades de saúde por conta própria. É um padrão conhecido em casos de fraude: quem enxerga o problema de perto sofre mais pressão do que quem está longe.
 fonte: CBS News e 60 Minutes. [CONFIRMAR o conflito familiar e os detalhes das ameaças com a reportagem]
 
 # CAPÍTULO 9 · A REPORTAGEM
 
-## cena: reporter | foto=jornal,silhueta | rotulo=Wall Street Journal, 2015 / Primeira página / Siemens | carimbo=Exposto | cam=in
+## cena: reporter | foto=jornal,silhueta | rotulo=Wall Street Journal, 2015 / Primeira página / Siemens | carimbo=Exposto | cam=in | pessoa=reporter
 Os dois acabaram falando com um repórter. Em outubro de dois mil e quinze, John Carreyrou, do Wall Street Journal, publicou na primeira página que a Theranos fazia a maior parte dos exames em máquinas tradicionais, de empresas como a Siemens, e não no Edison. A reportagem também apontava que o Edison podia dar resultados imprecisos. Carreyrou disse depois que não teria conseguido contar a história sem os denunciantes.
 fonte: WSJ (outubro de 2015)
 
-## cena: reacao | foto=escritorio,jornal | rotulo=A resposta / Negativa / Contra-ataque | carimbo=Negou | cam=esq
+## cena: reacao | foto=escritorio,jornal | rotulo=A resposta / Negativa / Contra-ataque | carimbo=Negou | cam=esq | pessoa=holmes
 A Theranos reagiu. Holmes e a empresa negaram as acusações e atacaram a credibilidade da reportagem, dizendo que a tecnologia funcionava. Foi uma resposta que, nos primeiros dias, convenceu muita gente. Afinal, tinha conselho famoso, parceiros grandes e uma fundadora carismática. Mas a pergunta mais simples continuava sem resposta: onde estavam os dados que provavam que o aparelho funcionava?
 fonte: WSJ e Fortune (outubro de 2015)
 
 # CAPÍTULO 10 · A QUEDA
 
-## cena: queda | foto=laudos_anulados,laboratorio,centrifuga | rotulo=Dois mil e dezesseis / Resultados anulados / Walgreens rompe | carimbo=Resultados anulados | cam=out
+## cena: queda | foto=laudos_anulados,laboratorio,centrifuga | rotulo=Dois mil e dezesseis / Resultados anulados / Walgreens rompe | carimbo=Resultados anulados | cam=out | pessoa=holmes
 A empresa contestou a reportagem. Mas as inspeções federais encontraram dados em que, segundo o repórter, o Edison falhava nos controles de qualidade em mais de trinta por cento das vezes. Em dois mil e dezesseis, a Theranos anulou dois anos de resultados do Edison. A Walgreens rompeu a parceria. E Sunny Balwani, presidente da empresa e ex-namorado dela, deixou o cargo.
 fonte: WSJ (2015-2016); Fortune (2016). [CONFIRMAR os 30 por cento e a data da saída de Balwani, maio de 2016]
 
 # CAPÍTULO 10B · OS PACIENTES
 
-## cena: pacientes | foto=sala_espera,farmacia_corredor,laudos_anulados | rotulo=Resultados errados / Pacientes / Médicos | carimbo=Quem pagou | cam=esq
+## cena: pacientes | foto=sala_espera,farmacia_corredor,laudos_anulados | rotulo=Resultados errados / Pacientes / Médicos | carimbo=Quem pagou | cam=esq | pessoa=paciente
 A parte mais grave da história não é dinheiro de investidor. São as pessoas que fizeram o exame. Quem foi a uma farmácia ou a uma clínica e recebeu um resultado da Theranos tomou decisões em cima dele: procurou ou deixou de procurar um médico, mudou um remédio, ou passou dias com medo de uma doença que talvez não tivesse. Depois que a empresa anulou os resultados do Edison, esses pacientes ficaram sem saber em que números confiar.
 fonte: Cobertura do caso; anulação de resultados em dois mil e dezesseis. [CONFIRMAR: quantos resultados foram anulados ou corrigidos; critério usado pela empresa.]
 
-## cena: pacientes2 | foto=laudos_anulados,sala_espera,documentos | rotulo=Testemunhos / Resultados incoerentes / Reembolsos | carimbo=Testemunho | cam=in
+## cena: pacientes2 | foto=laudos_anulados,sala_espera,documentos | rotulo=Testemunhos / Resultados incoerentes / Reembolsos | carimbo=Testemunho | cam=in | pessoa=paciente
 No julgamento, pacientes contaram o que viveram. Uma delas disse ter recebido um resultado que indicava perda de gravidez, algo que depois um exame de outro laboratório não confirmou. Outros relataram valores muito diferentes dos de laboratórios tradicionais. Em dois mil e dezessete, a Theranos fez um acordo com o estado do Arizona e devolveu dinheiro a pacientes. Mesmo assim, o júri absolveu Holmes das acusações ligadas a pacientes, e essa parte do caso ficou sem condenação.
 fonte: Testemunhos de pacientes no julgamento; acordo com a procuradoria do Arizona em dois mil e dezessete. [CONFIRMAR: relato da paciente sobre perda de gravidez (nome e detalhes); valor do acordo com o Arizona (cerca de quatro milhões e seiscentos mil dólares).]
 
@@ -177,17 +177,17 @@ fonte: AP e ABC News. [CONFIRMAR a data da dissolução e da acusação criminal
 
 # CAPÍTULO 12 · O JULGAMENTO
 
-## cena: julgamento | foto=escadaria_tribunal_noite,fachada_tribunal,tribunal_mesa_provas | rotulo=San Jose, 2021 / O júri / Onze acusações | carimbo=Julgamento | cam=esq
+## cena: julgamento | foto=escadaria_tribunal_noite,fachada_tribunal,tribunal_mesa_provas | rotulo=San Jose, 2021 / O júri / Onze acusações | carimbo=Julgamento | cam=esq | pessoa=juiz
 O julgamento aconteceu em San Jose, na Califórnia, e durou meses. Holmes enfrentou onze acusações de fraude: duas de conspiração e nove de fraude eletrônica, algumas ligadas a investidores e outras a pacientes. Ela decidiu depor em sua própria defesa. Os promotores mostraram documentos, mensagens e testemunhas, incluindo ex-funcionários e investidores, para sustentar que ela sabia que o aparelho não funcionava como dizia.
 fonte: NPR e AP (2021-2022). [CONFIRMAR o número de acusações por tipo]
 
-## cena: veredito | foto=juri_vazio,tribunal,martelo | rotulo=Janeiro de 2022 / Quatro culpadas / Quatro inocentes / Três sem acordo | carimbo=Culpada | cam=in
+## cena: veredito | foto=juri_vazio,tribunal,martelo | rotulo=Janeiro de 2022 / Quatro culpadas / Quatro inocentes / Três sem acordo | carimbo=Culpada | cam=in | pessoa=jurado,jurado,jurado
 Em janeiro de dois mil e vinte e dois, o júri condenou Holmes por quatro das onze acusações: uma de conspiração e três de fraude eletrônica, todas ligadas a enganar investidores. Em quatro acusações, ela foi absolvida, as ligadas a fraude contra pacientes. Nas outras três, os jurados não chegaram a um acordo. Para os jurados, ela estava distante demais dos pacientes. Já os investidores, não.
 fonte: NPR, 3 de janeiro de 2022
 
 # CAPÍTULO 12B · O QUE ELA DISSE NO TRIBUNAL
 
-## cena: depoimento | foto=tribunal,juri_vazio,martelo | rotulo=Depoimento / Dias no banco / Acreditava | carimbo=Depoimento | cam=in
+## cena: depoimento | foto=tribunal,juri_vazio,martelo | rotulo=Depoimento / Dias no banco / Acreditava | carimbo=Depoimento | cam=in | pessoa=holmes
 Durante o julgamento, Holmes fez algo que muitos réus evitam: subiu ao banco das testemunhas e falou por vários dias. Disse que acreditava na tecnologia e que errou, mas não teve a intenção de enganar ninguém. Atribuiu parte dos problemas a outras pessoas e à complexidade do trabalho no laboratório. Os promotores responderam com documentos e mensagens que, segundo eles, mostravam o contrário.
 fonte: Cobertura do julgamento (Reuters, Associated Press, CNN, New York Times, dois mil e vinte e um). [CONFIRMAR: número de dias do depoimento; versão exata sobre atribuir culpa a outros.]
 
@@ -203,17 +203,17 @@ fonte: Cobertura da imprensa de negócios sobre perdas de investidores. [CONFIRM
 
 # CAPÍTULO 12D · O OUTRO RÉU
 
-## cena: balwani | foto=tribunal,corredor_prisao | rotulo=Julgamento separado / Doze acusações | carimbo=Culpado | cam=dir
+## cena: balwani | foto=tribunal,corredor_prisao | rotulo=Julgamento separado / Doze acusações | carimbo=Culpado | cam=dir | pessoa=balwani
 Sunny Balwani foi julgado separadamente e condenado em todas as doze acusações, de fraude contra investidores e contra pacientes. A diferença importa. Holmes era a cara pública da Theranos, e Balwani, o executor nos bastidores. Para a Justiça, os dois responderam pelo que fizeram, em graus diferentes. E o caso mostrou que a defesa de que tudo era responsabilidade do outro não convenceu os jurados.
 fonte: NPR e AP (2022). [CONFIRMAR a resposta do júri e a data da condenação de Balwani]
 
 # CAPÍTULO 13 · A SENTENÇA E A PRISÃO
 
-## cena: sentenca | foto=martelo,tribunal,cela | rotulo=Novembro de 2022 / Cento e trinta e cinco meses / Devolver dinheiro | carimbo=Onze anos e três meses | cam=in
+## cena: sentenca | foto=martelo,tribunal,cela | rotulo=Novembro de 2022 / Cento e trinta e cinco meses / Devolver dinheiro | carimbo=Onze anos e três meses | cam=in | pessoa=juiz
 Em novembro de dois mil e vinte e dois, a promotoria pediu quinze anos. A defesa pediu dezoito meses. O juiz Edward Davila decidiu por cento e trinta e cinco meses, onze anos e três meses, mais três anos de liberdade supervisionada. Ela ainda foi obrigada a devolver aos investidores quatrocentos e cinquenta e dois milhões de dólares. Balwani pegou cerca de treze anos.
 fonte: NPR, ABC News e AP. [CONFIRMAR a pena de Balwani, o valor de 452 milhões e a data da ordem de restituição]
 
-## cena: prisao | foto=grade_prisao_externa,corredor_prisao,cela | rotulo=Trinta de maio de dois mil e vinte e três / Prisão federal no Texas | carimbo=Presa | cam=out
+## cena: prisao | foto=grade_prisao_externa,corredor_prisao,cela | rotulo=Trinta de maio de dois mil e vinte e três / Prisão federal no Texas | carimbo=Presa | cam=out | pessoa=holmes
 Em trinta de maio de dois mil e vinte e três, Holmes entrou numa prisão federal no Texas. A apresentação tinha sido adiada, depois de pedidos da defesa. Ela era mãe de dois filhos pequenos, e a defesa usou isso como argumento. Foi o fim de um caminho que começou quase vinte anos antes, quando uma jovem de dezenove anos largou a faculdade para salvar o mundo com uma gota de sangue.
 fonte: ABC News e AP (2023). [CONFIRMAR o número de filhos e a data exata de entrada]
 
