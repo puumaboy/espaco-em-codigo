@@ -10,7 +10,7 @@ ifeq ($(MODEL),caso3d)
   W=1920
   H=1080
 endif
-ifeq ($(MODEL),arquivo-aberto)
+ifeq ($(MODEL)$(CURTO),arquivo-aberto)
   W=1920
   H=1080
 endif

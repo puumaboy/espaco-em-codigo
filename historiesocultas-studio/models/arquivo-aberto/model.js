@@ -57,17 +57,17 @@ function mesa(ctx, W, H) {
 }
 
 export function draw(ctx, t, scene, st, si, D) {
-  const { W, H } = D, u = W / 1920, o = scene.opts, P = planos(D, si);
+  const { W, H } = D, V = H > W, VW = V ? 1080 : 1920, VH = V ? 1920 : 1080, u = W / VW, o = scene.opts, P = planos(D, si);
   let k = P.findIndex((p) => t >= p.t0 && t < p.t1); if (k < 0) k = P.length - 1;
   const pl = P[k], sp = t - pl.t0, dur = Math.max(0.6, pl.t1 - pl.t0), p = Math.min(1, sp / dur);
   const fotos = (o.foto || "").split(",").map((s) => s.trim()).filter(Boolean), nome = fotos.length ? fotos[(k + si) % fotos.length] : null;
   const labs = (o.rotulo || "").split("/").map((s) => s.trim().toUpperCase()).filter(Boolean), lab = labs.length ? labs[k % labs.length] : "";
   const cam = o.cam || ["in", "out", "esq", "dir"][(si + k) % 4];
-  ctx.save(); ctx.scale(u, u); mesa(ctx, 1920, 1080);
+  ctx.save(); ctx.scale(u, u); mesa(ctx, VW, VH);
   // foto: queda na mesa (0,35 s), depois deriva lenta
   const drop = 1 - ease(sp / 0.35), rot = ((hash(si * 31 + k, 7) - 0.5) * 3.2 + Math.sin(t * 0.35) * 0.3) * Math.PI / 180;
-  const PWd = 1380, PHt = 776, BORD = 34, BOT = 92, TW = PWd + BORD * 2, TH = PHt + BORD + BOT, z = 0.95 + 0.04 * ease(sp / 5) + drop * 0.08;
-  ctx.save(); ctx.translate(960 + Math.sin(t * 0.3 + si) * 6, 470 - drop * 120); ctx.rotate(rot); ctx.scale(z, z);
+  const PWd = V ? 900 : 1380, PHt = V ? 1180 : 776, BORD = 34, BOT = 92, TW = PWd + BORD * 2, TH = PHt + BORD + BOT, z = 0.95 + 0.04 * ease(sp / 5) + drop * 0.08;
+  ctx.save(); ctx.translate(VW / 2 + Math.sin(t * 0.3 + si) * 6, (V ? 830 : 470) - drop * 120); ctx.rotate(rot); ctx.scale(z, z);
   ctx.shadowColor = "rgba(0,0,0,.6)"; ctx.shadowBlur = 36 * (1 - drop * 0.5); ctx.shadowOffsetY = 16 + drop * 26; ctx.fillStyle = "#efe4c8"; ctx.fillRect(-TW / 2, -TH / 2, TW, TH); ctx.shadowColor = "transparent";
   ctx.strokeStyle = "rgba(120,95,50,.5)"; ctx.lineWidth = 3; ctx.strokeRect(-TW / 2 + 8, -TH / 2 + 8, TW - 16, TH - 16);
   ctx.save(); ctx.beginPath(); ctx.rect(-PWd / 2, -TH / 2 + BORD, PWd, PHt); ctx.clip();
@@ -83,12 +83,12 @@ export function draw(ctx, t, scene, st, si, D) {
   ctx.strokeStyle = "#2a1d10"; ctx.lineWidth = 4; ctx.strokeRect(-PWd / 2, -TH / 2 + BORD, PWd, PHt);
   fita(ctx, -TW / 2 + 90, -TH / 2 + 10, -0.45); fita(ctx, TW / 2 - 90, -TH / 2 + 10, 0.45);
   if (lab) { const n = Math.max(0, Math.min(lab.length, Math.floor((sp - 0.35) * 24))); let f = 44; ctx.font = `700 ${f}px "Courier New", monospace`; while (ctx.measureText(lab).width > PWd - 40 && f > 22) { f -= 2; ctx.font = `700 ${f}px "Courier New", monospace`; } ctx.fillStyle = "#1c1710"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(lab.slice(0, n) + (n < lab.length && Math.floor(t * 4) % 2 ? "_" : ""), 0, TH / 2 - BOT / 2 + 2); }
-  if (o.carimbo && k === 0 && sp > 0.9) { const a = Math.min(1, (sp - 0.9) / 0.15), kk = 1 + (1 - ease(a)) * 1.2; ctx.save(); ctx.translate(430, 230); ctx.rotate(-0.2); ctx.scale(kk, kk); ctx.globalAlpha = 0.92 * ease(a); ctx.strokeStyle = "#a82f28"; ctx.fillStyle = "#a82f28"; ctx.lineWidth = 9; const ct = o.carimbo.toUpperCase(); let cf = 76; ctx.font = `900 ${cf}px Inter`; while (ctx.measureText(ct).width > 620 && cf > 28) { cf -= 4; ctx.font = `900 ${cf}px Inter`; } const cw = ctx.measureText(ct).width + 56; ctx.fillStyle = "rgba(239,228,200,.55)"; ctx.fillRect(-cw / 2, -cf * 0.74, cw, cf * 1.48); ctx.fillStyle = "#a82f28"; ctx.strokeRect(-cw / 2, -cf * 0.74, cw, cf * 1.48); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(ct, 0, cf * 0.05); ctx.restore(); }
+  if (o.carimbo && k === 0 && sp > 0.9) { const a = Math.min(1, (sp - 0.9) / 0.15), kk = 1 + (1 - ease(a)) * 1.2; ctx.save(); ctx.translate(V ? 300 : 430, V ? 330 : 230); ctx.rotate(-0.2); ctx.scale(kk, kk); ctx.globalAlpha = 0.92 * ease(a); ctx.strokeStyle = "#a82f28"; ctx.fillStyle = "#a82f28"; ctx.lineWidth = 9; const ct = o.carimbo.toUpperCase(); let cf = 76; ctx.font = `900 ${cf}px Inter`; while (ctx.measureText(ct).width > 620 && cf > 28) { cf -= 4; ctx.font = `900 ${cf}px Inter`; } const cw = ctx.measureText(ct).width + 56; ctx.fillStyle = "rgba(239,228,200,.55)"; ctx.fillRect(-cw / 2, -cf * 0.74, cw, cf * 1.48); ctx.fillStyle = "#a82f28"; ctx.strokeRect(-cw / 2, -cf * 0.74, cw, cf * 1.48); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(ct, 0, cf * 0.05); ctx.restore(); }
   ctx.restore();
   // grão, riscos e vinheta
   const f = Math.floor(t * 24); ctx.globalAlpha = 0.5; ctx.strokeStyle = "rgba(255,245,220,.22)"; ctx.lineWidth = 2;
-  for (let i = 0; i < 3; i++) if (hash(f, i) > 0.55) { const x = hash(f, i + 11) * 1920; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + hash(f, i + 3) * 10 - 5, 1080); ctx.stroke(); }
-  ctx.globalAlpha = 0.07; ctx.fillStyle = "#fff"; for (let i = 0; i < 120; i++) ctx.fillRect(hash(f, i + 40) * 1920, hash(f, i + 80) * 1080, 3, 3); ctx.globalAlpha = 1;
-  const v = ctx.createRadialGradient(960, 540, 400, 960, 540, 1250); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,.5)"); ctx.fillStyle = v; ctx.fillRect(0, 0, 1920, 1080);
+  for (let i = 0; i < 3; i++) if (hash(f, i) > 0.55) { const x = hash(f, i + 11) * VW; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + hash(f, i + 3) * 10 - 5, VH); ctx.stroke(); }
+  ctx.globalAlpha = 0.07; ctx.fillStyle = "#fff"; for (let i = 0; i < 120; i++) ctx.fillRect(hash(f, i + 40) * VW, hash(f, i + 80) * VH, 3, 3); ctx.globalAlpha = 1;
+  const v = ctx.createRadialGradient(VW / 2, VH / 2, 400, VW / 2, VH / 2, V ? 1300 : 1250); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,.5)"); ctx.fillStyle = v; ctx.fillRect(0, 0, VW, VH);
   ctx.restore();
 }
