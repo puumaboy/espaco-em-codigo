@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05070a}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Courier New",monospace}
+.scene{position:absolute;inset:0;opacity:0}
+.sky{position:absolute;inset:0;background:linear-gradient(#04060a 0%,#101a24 30%,#3a3a34 47.5%,#0c121a 47.7%,#05070a 100%)}
+.refl{position:absolute;left:750px;top:925px;width:160px;height:520px;background:linear-gradient(rgba(217,200,157,.38),rgba(217,200,157,0));filter:blur(22px)}
+.moon{position:absolute;left:700px;top:470px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#efe4c8 0%,#d9c89d 30%,rgba(217,200,157,0) 70%);opacity:.8}
+svg.w{position:absolute;left:-200px;width:1480px}
+.sub{position:absolute;left:50px;width:840px;top:1000px;text-align:center;color:#FFD83A;font:900 80px/1.05 Inter,Arial,sans-serif;text-transform:uppercase;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-shadow:0 6px 0 #000}
+.lab{position:absolute;left:100px;width:760px;top:340px;text-align:center;color:#e9ddc0;font:700 30px "Courier New",monospace;letter-spacing:1px}
+.stamp{position:absolute;left:90px;top:520px;color:#c0392b;border:10px solid #c0392b;padding:6px 26px;font:900 78px Inter,Arial,sans-serif;transform:rotate(-8deg);opacity:0}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.75) 100%)}
+.grain{position:absolute;inset:-40px;opacity:.12;mix-blend-mode:screen}
+#intro{position:absolute;inset:0;background:#e9dcbc;opacity:1}
+#intro .a{position:absolute;top:640px;width:100%;text-align:center;font:700 34px "Courier New";letter-spacing:6px;color:#2a1d10}
+#intro .b{position:absolute;top:760px;width:100%;text-align:center;font:900 150px/1 Georgia,serif;color:#FFD83A;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+#intro .c{position:absolute;top:1180px;width:100%;text-align:center;font:italic 700 36px Georgia,serif;color:#2a1d10}
+.fig{position:absolute;top:620px;width:80px;height:260px;opacity:0}
+.note{position:absolute;left:100px;width:760px;top:880px;text-align:center;color:#cdbf9c;font:700 32px "Courier New";letter-spacing:2px;opacity:0}
+.log{position:absolute;left:110px;top:330px;width:760px;height:520px;background:#d8c9a2;border:6px solid #3a2a18;transform:rotate(-2deg);opacity:0;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.log p{position:absolute;left:50px;top:60px;font:700 44px "Courier New";color:#2a1d10;line-height:1.5}
+.log .n{position:absolute;right:60px;bottom:30px;font:900 120px Georgia;color:#a82f28}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="51.61" data-width="1080" data-height="1920">
+
+<div id="A" class="scene clip" data-start="3.00" data-duration="18.00" data-track-index="0">
+ <div class="sky"></div><div class="moon"></div><div class="refl"></div>
+ <svg id="shipA" class="w" style="top:560px" viewBox="-740 -360 1480 560" width="1480" height="560"><g class="ship">
+<path d="M-250 40 L260 40 L220 105 L-205 105 Z" fill="#0b0d10"/>
+<rect x="-250" y="30" width="510" height="12" fill="#14171b"/>
+<line x1="-110" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="9"/>
+<line x1="70" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="9"/>
+<line x1="-250" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="2.5"/>
+<line x1="260" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="2.5"/>
+<path d="M-100 -300 Q-30 -160 -100 -40 L-205 -48 Q-150 -170 -100 -300Z" fill="#1a1e24" stroke="#0b0d10" stroke-width="3"/>
+<path d="M80 -270 Q150 -150 80 -40 L-10 -45 Q30 -160 80 -270Z" fill="#171b20" stroke="#0b0d10" stroke-width="3"/>
+<path d="M-100 -250 L-60 -230 L-70 -190 Z" fill="#0b0d10" opacity=".7"/>
+</g></svg>
+ <svg id="seaA" data-layout-allow-overflow class="w" style="top:890px" viewBox="0 0 1480 1100" width="1480" height="1100"><path d="M0 40 Q95 0 185 40 T370 40 T555 40 T740 40 T925 40 T1110 40 T1295 40 T1480 40 V1100 H0Z" fill="#0b121a"/><path d="M0 120 Q95 90 185 120 T370 120 T555 120 T740 120 T925 120 T1110 120 T1295 120 T1480 120 V1100 H0Z" fill="#04060a" opacity=".9"/></svg>
+ <div class="lab" id="labA">4 DE DEZEMBRO DE 1872 · ATLÂNTICO</div><div class="stamp" id="stampA">À DERIVA</div>
+</div>
+
+<div id="B" class="scene clip" data-start="20.20" data-duration="12.78" data-track-index="0">
+ <div class="sky" style="background:linear-gradient(#06080c,#16202a 50%,#05070a)"></div>
+ <svg class="w" style="top:380px;left:-200px" viewBox="-740 -360 1480 560" width="1480" height="560" id="shipB"><g transform="scale(1.4)"><g class="ship">
+<path d="M-250 40 L260 40 L220 105 L-205 105 Z" fill="#0b0d10"/>
+<rect x="-250" y="30" width="510" height="12" fill="#14171b"/>
+<line x1="-110" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="9"/>
+<line x1="70" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="9"/>
+<line x1="-250" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="2.5"/>
+<line x1="260" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="2.5"/>
+<path d="M-100 -300 Q-30 -160 -100 -40 L-205 -48 Q-150 -170 -100 -300Z" fill="#1a1e24" stroke="#0b0d10" stroke-width="3"/>
+<path d="M80 -270 Q150 -150 80 -40 L-10 -45 Q30 -160 80 -270Z" fill="#171b20" stroke="#0b0d10" stroke-width="3"/>
+<path d="M-100 -250 L-60 -230 L-70 -190 Z" fill="#0b0d10" opacity=".7"/>
+</g></g></svg>
+ <svg data-layout-allow-overflow class="w" style="top:890px" viewBox="0 0 1480 1100" width="1480" height="1100"><path d="M0 40 Q95 0 185 40 T370 40 T555 40 T740 40 T925 40 T1110 40 T1295 40 T1480 40 V1100 H0Z" fill="#0b121a"/></svg>
+ <svg class="fig" id="f0" style="left:70px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f1" style="left:165px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f2" style="left:260px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f3" style="left:355px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f4" style="left:450px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f5" style="left:545px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f6" style="left:640px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f7" style="left:735px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f8" style="left:830px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg><svg class="fig" id="f9" style="left:925px" viewBox="0 0 80 260"><g fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="9 8"><circle cx="40" cy="36" r="26"/><path d="M8 250 V120 Q8 82 40 82 Q72 82 72 120 V250"/></g></svg>
+ <div class="note" id="noteB">10 PESSOAS. NENHUMA A BORDO.</div>
+</div>
+
+<div id="C" class="scene clip" data-start="31.68" data-duration="12.28" data-track-index="0">
+ <div class="sky" style="background:linear-gradient(#05070a,#121b24 55%,#05070a)"></div>
+ <svg class="w" style="top:560px" viewBox="-740 -360 1480 560" width="1480" height="560" id="shipC"><g class="ship">
+<path d="M-250 40 L260 40 L220 105 L-205 105 Z" fill="#0b0d10"/>
+<rect x="-250" y="30" width="510" height="12" fill="#14171b"/>
+<line x1="-110" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="9"/>
+<line x1="70" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="9"/>
+<line x1="-250" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="2.5"/>
+<line x1="260" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="2.5"/>
+<path d="M-100 -300 Q-30 -160 -100 -40 L-205 -48 Q-150 -170 -100 -300Z" fill="#1a1e24" stroke="#0b0d10" stroke-width="3"/>
+<path d="M80 -270 Q150 -150 80 -40 L-10 -45 Q30 -160 80 -270Z" fill="#171b20" stroke="#0b0d10" stroke-width="3"/>
+<path d="M-100 -250 L-60 -230 L-70 -190 Z" fill="#0b0d10" opacity=".7"/>
+</g></svg>
+ <svg data-layout-allow-overflow class="w" style="top:890px" viewBox="0 0 1480 1100" width="1480" height="1100"><path d="M0 40 Q95 0 185 40 T370 40 T555 40 T740 40 T925 40 T1110 40 T1295 40 T1480 40 V1100 H0Z" fill="#0b121a"/></svg>
+ <svg id="boatC" style="position:absolute;left:560px;top:880px;opacity:0" viewBox="0 0 300 90" width="300" height="90"><path d="M5 10 Q150 100 295 10 Z" fill="none" stroke="#e9ddc0" stroke-width="4" stroke-dasharray="10 8"/></svg>
+ <div class="log" id="logC"><p>DIÁRIO DE BORDO<br>ÚLTIMO REGISTRO<br>25 DE NOVEMBRO</p><div class="n"><span id="nC">0</span> DIAS</div></div>
+</div>
+
+<div id="D" class="scene clip" data-start="43.16" data-duration="8.45" data-track-index="0">
+ <div class="sky"></div><div class="moon"></div><div class="refl"></div>
+ <svg id="shipD" data-layout-allow-overflow class="w" style="top:600px" viewBox="-740 -360 1480 560" width="1480" height="560"><g transform="translate(0,-40) scale(.5)"><g class="ship">
+<path d="M-250 40 L260 40 L220 105 L-205 105 Z" fill="#0b0d10"/>
+<rect x="-250" y="30" width="510" height="12" fill="#14171b"/>
+<line x1="-110" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="9"/>
+<line x1="70" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="9"/>
+<line x1="-250" y1="30" x2="-110" y2="-330" stroke="#0b0d10" stroke-width="2.5"/>
+<line x1="260" y1="30" x2="70" y2="-300" stroke="#0b0d10" stroke-width="2.5"/>
+<path d="M-100 -300 Q-30 -160 -100 -40 L-205 -48 Q-150 -170 -100 -300Z" fill="#1a1e24" stroke="#0b0d10" stroke-width="3"/>
+<path d="M80 -270 Q150 -150 80 -40 L-10 -45 Q30 -160 80 -270Z" fill="#171b20" stroke="#0b0d10" stroke-width="3"/>
+<path d="M-100 -250 L-60 -230 L-70 -190 Z" fill="#0b0d10" opacity=".7"/>
+</g></g></svg>
+ <svg data-layout-allow-overflow class="w" style="top:900px" viewBox="0 0 1480 1100" width="1480" height="1100"><path d="M0 40 Q95 0 185 40 T370 40 T555 40 T740 40 T925 40 T1110 40 T1295 40 T1480 40 V1100 H0Z" fill="#06090d"/></svg>
+ <div class="lab" id="labD" style="top:340px;font-size:34px">E O OCEANO NÃO RESPONDE</div>
+</div>
+
+<div class="grain" id="grain" data-layout-allow-occlusion><svg width="1160" height="2000"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 .9  0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg></div>
+<div class="vig" data-layout-allow-occlusion></div>
+<div id="s0" class="sub clip" data-start="3.00" data-duration="1.32" data-track-index="5" data-track-kind="captions">QUATRO DE DEZEMBRO</div>
+<div id="s1" class="sub clip" data-start="4.32" data-duration="1.55" data-track-index="5" data-track-kind="captions">DE MIL OITOCENTOS</div>
+<div id="s2" class="sub clip" data-start="5.87" data-duration="1.45" data-track-index="5" data-track-kind="captions">E SETENTA E</div>
+<div id="s3" class="sub clip" data-start="7.32" data-duration="0.48" data-track-index="5" data-track-kind="captions">DOIS</div>
+<div id="s4" class="sub clip" data-start="7.80" data-duration="0.54" data-track-index="5" data-track-kind="captions">NO MEIO DO</div>
+<div id="s5" class="sub clip" data-start="8.34" data-duration="0.86" data-track-index="5" data-track-kind="captions">ATLÂNTICO</div>
+<div id="s6" class="sub clip" data-start="9.20" data-duration="0.82" data-track-index="5" data-track-kind="captions">UMA TRIPULAÇÃO</div>
+<div id="s7" class="sub clip" data-start="10.02" data-duration="1.18" data-track-index="5" data-track-kind="captions">AVISTA UM NAVIO</div>
+<div id="s8" class="sub clip" data-start="11.20" data-duration="1.00" data-track-index="5" data-track-kind="captions">À DERIVA</div>
+<div id="s9" class="sub clip" data-start="12.20" data-duration="0.94" data-track-index="5" data-track-kind="captions">AS VELAS ESTÃO</div>
+<div id="s10" class="sub clip" data-start="13.14" data-duration="1.42" data-track-index="5" data-track-kind="captions">DANIFICADAS</div>
+<div id="s11" class="sub clip" data-start="14.56" data-duration="1.38" data-track-index="5" data-track-kind="captions">E NINGUÉM RESPONDE</div>
+<div id="s12" class="sub clip" data-start="15.94" data-duration="0.88" data-track-index="5" data-track-kind="captions">AOS SINAIS</div>
+<div id="s13" class="sub clip" data-start="16.82" data-duration="0.76" data-track-index="5" data-track-kind="captions">ELES SOBEM A</div>
+<div id="s14" class="sub clip" data-start="17.58" data-duration="0.74" data-track-index="5" data-track-kind="captions">BORDO</div>
+<div id="s15" class="sub clip" data-start="18.32" data-duration="0.72" data-track-index="5" data-track-kind="captions">É O MARY</div>
+<div id="s16" class="sub clip" data-start="19.04" data-duration="1.16" data-track-index="5" data-track-kind="captions">CELESTE</div>
+<div id="s17" class="sub clip" data-start="20.20" data-duration="1.04" data-track-index="5" data-track-kind="captions">A CARGA ESTÁ</div>
+<div id="s18" class="sub clip" data-start="21.24" data-duration="1.94" data-track-index="5" data-track-kind="captions">QUASE TODA ALI</div>
+<div id="s19" class="sub clip" data-start="23.18" data-duration="0.88" data-track-index="5" data-track-kind="captions">OS PERTENCES</div>
+<div id="s20" class="sub clip" data-start="24.06" data-duration="0.76" data-track-index="5" data-track-kind="captions">DA TRIPULAÇÃO</div>
+<div id="s21" class="sub clip" data-start="24.82" data-duration="0.70" data-track-index="5" data-track-kind="captions">TAMBÉM</div>
+<div id="s22" class="sub clip" data-start="25.52" data-duration="0.62" data-track-index="5" data-track-kind="captions">MAS NÃO HÁ</div>
+<div id="s23" class="sub clip" data-start="26.14" data-duration="0.70" data-track-index="5" data-track-kind="captions">NINGUÉM</div>
+<div id="s24" class="sub clip" data-start="26.84" data-duration="1.04" data-track-index="5" data-track-kind="captions">NEM O CAPITÃO</div>
+<div id="s25" class="sub clip" data-start="27.88" data-duration="0.82" data-track-index="5" data-track-kind="captions">NEM A ESPOSA</div>
+<div id="s26" class="sub clip" data-start="28.70" data-duration="0.48" data-track-index="5" data-track-kind="captions">NEM A FILHA</div>
+<div id="s27" class="sub clip" data-start="29.18" data-duration="1.00" data-track-index="5" data-track-kind="captions">DE DOIS ANOS</div>
+<div id="s28" class="sub clip" data-start="30.18" data-duration="0.94" data-track-index="5" data-track-kind="captions">NEM OS SETE</div>
+<div id="s29" class="sub clip" data-start="31.12" data-duration="0.56" data-track-index="5" data-track-kind="captions">MARINHEIROS</div>
+<div id="s30" class="sub clip" data-start="31.68" data-duration="2.42" data-track-index="5" data-track-kind="captions">O BOTE SALVA-VIDAS</div>
+<div id="s31" class="sub clip" data-start="34.10" data-duration="0.82" data-track-index="5" data-track-kind="captions">SUMIU</div>
+<div id="s32" class="sub clip" data-start="34.92" data-duration="1.04" data-track-index="5" data-track-kind="captions">O ÚLTIMO REGISTRO</div>
+<div id="s33" class="sub clip" data-start="35.96" data-duration="0.70" data-track-index="5" data-track-kind="captions">NO DIÁRIO DE</div>
+<div id="s34" class="sub clip" data-start="36.66" data-duration="1.52" data-track-index="5" data-track-kind="captions">BORDO TINHA NOVE</div>
+<div id="s35" class="sub clip" data-start="38.18" data-duration="0.72" data-track-index="5" data-track-kind="captions">DIAS</div>
+<div id="s36" class="sub clip" data-start="38.90" data-duration="0.84" data-track-index="5" data-track-kind="captions">E O NAVIO</div>
+<div id="s37" class="sub clip" data-start="39.74" data-duration="1.30" data-track-index="5" data-track-kind="captions">VAGOU SOZINHO</div>
+<div id="s38" class="sub clip" data-start="41.04" data-duration="0.88" data-track-index="5" data-track-kind="captions">POR CENTENAS</div>
+<div id="s39" class="sub clip" data-start="41.92" data-duration="1.24" data-track-index="5" data-track-kind="captions">DE QUILÔMETROS</div>
+<div id="s40" class="sub clip" data-start="43.16" data-duration="0.72" data-track-index="5" data-track-kind="captions">POR QUE UMA</div>
+<div id="s41" class="sub clip" data-start="43.88" data-duration="1.04" data-track-index="5" data-track-kind="captions">FAMÍLIA INTEIRA</div>
+<div id="s42" class="sub clip" data-start="44.92" data-duration="1.76" data-track-index="5" data-track-kind="captions">DEIXARIA UM NAVIO</div>
+<div id="s43" class="sub clip" data-start="46.68" data-duration="0.48" data-track-index="5" data-track-kind="captions">INTEIRO</div>
+<div id="s44" class="sub clip" data-start="47.16" data-duration="1.12" data-track-index="5" data-track-kind="captions">PARA ENTRAR NUM</div>
+<div id="s45" class="sub clip" data-start="48.28" data-duration="1.12" data-track-index="5" data-track-kind="captions">BOTE NO MEIO</div>
+<div id="s46" class="sub clip" data-start="49.40" data-duration="2.21" data-track-index="5" data-track-kind="captions">DO OCEANO?</div>
+
+<div id="intro" class="clip" data-start="0" data-duration="3.0" data-track-index="9"><div class="a">ARQUIVO · DOCUMENTÁRIO</div><div class="b">HISTORIES<br>OCULTAS</div><div class="c">histórias reais que quase ninguém conta</div></div>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+const S=(id,a,b)=>tl.to(id,{opacity:1,duration:.5},a).to(id,{opacity:0,duration:.5},b);
+tl.set("#A",{opacity:1},3.00).set("#B",{opacity:0},0);
+tl.fromTo("#A",{opacity:0},{opacity:1,duration:.6},3.00);
+tl.fromTo("#B",{opacity:0},{opacity:1,duration:.5},20.20);
+tl.fromTo("#C",{opacity:0},{opacity:1,duration:.5},31.68);
+tl.fromTo("#D",{opacity:0},{opacity:1,duration:.5},43.16);
+tl.to("#B",{opacity:0,duration:.4},32.58).to("#C",{opacity:0,duration:.4},43.46).to("#A",{opacity:0,duration:.4},20.50);
+tl.to("#intro",{opacity:0,duration:.3},2.7);
+tl.fromTo("#grain",{x:0,y:0},{x:-30,y:-24,duration:51.61,ease:"none"},0);
+// A: navio à deriva, câmera lenta
+tl.fromTo("#shipA",{y:0,scale:.75,rotation:-1.2,transformOrigin:"50% 80%"},{y:20,scale:1,rotation:1.2,duration:17,ease:"sine.inOut"},3.00);
+tl.fromTo("#seaA",{x:0},{x:-185,duration:17,ease:"none"},3.00);
+
+tl.fromTo("#labA",{opacity:0},{opacity:1,duration:.6},3.60);
+tl.fromTo("#stampA",{opacity:0,scale:2},{opacity:.92,scale:1,duration:.25,ease:"power4.out"},18.40);
+// B: pessoas ausentes
+tl.fromTo("#shipB",{scale:1.05,x:0},{scale:1,x:-30,duration:11.5,ease:"none"},20.20);
+for(let i=0;i<10;i++)tl.fromTo("#f"+i,{opacity:0,y:20},{opacity:.85,y:0,duration:.35},26.20+i*0.38);
+tl.fromTo("#noteB",{opacity:0},{opacity:1,duration:.4},29.10);
+// C: bote sumiu + diário
+tl.fromTo("#shipC",{scale:1,x:0},{scale:1.1,x:-40,duration:11.5,ease:"none"},31.68);
+tl.fromTo("#boatC",{opacity:0},{opacity:.9,duration:.5},32.70);
+tl.fromTo("#logC",{opacity:0,y:60,rotation:-6},{opacity:1,y:0,rotation:-2,duration:.5,ease:"power3.out"},35.20);
+tl.fromTo("#nC",{textContent:0},{textContent:9,duration:1.2,snap:{textContent:1},ease:"none"},37.40);
+// D: oceano, pergunta no ar
+tl.fromTo("#shipD",{scale:1.3,y:0,transformOrigin:"50% 62%"},{scale:.8,y:0,duration:7.5,ease:"none",transformOrigin:"50% 70%"},43.16);
+tl.fromTo("#labD",{opacity:0},{opacity:.9,duration:.8},45.00);
+tl.fromTo("#s0",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},3.00);
+tl.fromTo("#s1",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},4.32);
+tl.fromTo("#s2",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},5.87);
+tl.fromTo("#s3",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},7.32);
+tl.fromTo("#s4",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},7.80);
+tl.fromTo("#s5",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},8.34);
+tl.fromTo("#s6",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},9.20);
+tl.fromTo("#s7",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},10.02);
+tl.fromTo("#s8",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},11.20);
+tl.fromTo("#s9",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},12.20);
+tl.fromTo("#s10",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},13.14);
+tl.fromTo("#s11",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},14.56);
+tl.fromTo("#s12",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},15.94);
+tl.fromTo("#s13",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},16.82);
+tl.fromTo("#s14",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},17.58);
+tl.fromTo("#s15",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},18.32);
+tl.fromTo("#s16",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},19.04);
+tl.fromTo("#s17",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},20.20);
+tl.fromTo("#s18",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},21.24);
+tl.fromTo("#s19",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},23.18);
+tl.fromTo("#s20",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},24.06);
+tl.fromTo("#s21",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},24.82);
+tl.fromTo("#s22",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},25.52);
+tl.fromTo("#s23",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},26.14);
+tl.fromTo("#s24",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},26.84);
+tl.fromTo("#s25",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},27.88);
+tl.fromTo("#s26",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},28.70);
+tl.fromTo("#s27",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},29.18);
+tl.fromTo("#s28",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},30.18);
+tl.fromTo("#s29",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},31.12);
+tl.fromTo("#s30",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},31.68);
+tl.fromTo("#s31",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},34.10);
+tl.fromTo("#s32",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},34.92);
+tl.fromTo("#s33",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},35.96);
+tl.fromTo("#s34",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},36.66);
+tl.fromTo("#s35",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},38.18);
+tl.fromTo("#s36",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},38.90);
+tl.fromTo("#s37",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},39.74);
+tl.fromTo("#s38",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},41.04);
+tl.fromTo("#s39",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},41.92);
+tl.fromTo("#s40",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},43.16);
+tl.fromTo("#s41",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},43.88);
+tl.fromTo("#s42",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},44.92);
+tl.fromTo("#s43",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},46.68);
+tl.fromTo("#s44",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},47.16);
+tl.fromTo("#s45",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},48.28);
+tl.fromTo("#s46",{opacity:0,y:18,scale:.94},{opacity:1,y:0,scale:1,duration:.14,ease:"power3.out"},49.40);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>
