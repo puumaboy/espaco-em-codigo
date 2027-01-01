@@ -17,7 +17,7 @@ export const existe = (arquivo: string) => getStaticFiles().some((a) => a.name =
 
 type Props = {ator: Ator; pose: Pose; posicao: Ponto};
 const Corpo = ({ator, pose, posicao}: Props) => (
-  <Boneco personagem={elenco[ator.quem]} pose={pose} posicao={posicao} giro={ator.giro ?? 0} />
+  <Boneco personagem={elenco[ator.quem]} pose={pose} posicao={posicao} giro={ator.giro ?? 0} figurino={ator.figurino} />
 );
 const ComAudio = ({fala, ...p}: Props & {fala: Fala}) => {
   const quadro = useCurrentFrame();

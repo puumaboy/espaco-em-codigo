@@ -6,7 +6,7 @@ export const Teste = () => (
   <AbsoluteFill style={{background: 'linear-gradient(#3a2418, #120b08)'}}>
     <Camera>
       <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center'}}>
-        <Img src={staticFile('personagens/bryan.png')} style={{width: '100%'}} />
+        <Img src={staticFile('characters/bryan/identity/bryan.png')} style={{width: '100%'}} />
       </AbsoluteFill>
     </Camera>
   </AbsoluteFill>

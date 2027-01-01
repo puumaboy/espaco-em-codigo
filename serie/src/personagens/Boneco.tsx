@@ -1,5 +1,7 @@
 import type {ReactNode} from 'react';
 import type {Expressao, Pose} from '../animacao/pose';
+import {vestir} from '../figurinos';
+import type {Pecas} from '../figurinos/tipos';
 import type {Personagem} from './tipos';
 
 // Boneco PROVISÓRIO: articulado, com as cores e proporções do personagem. Não é o rosto oficial.
@@ -89,9 +91,57 @@ const Cabelo = ({p}: {p: Personagem}) => {
   );
 };
 
-export const Boneco = ({personagem: p, pose, posicao = [0, 0, 0], giro = 0}: {
-  personagem: Personagem; pose: Pose; posicao?: [number, number, number]; giro?: number;
+// Peças que vão por cima do tronco, no mesmo corpo
+const Tronco = ({r, c, y, cor}: {r: number; c: number; y: number; cor: string}) => (
+  <mesh position={[0, y, 0]} castShadow>
+    <capsuleGeometry args={[r, c, 8, 24]} />
+    <meshStandardMaterial color={cor} roughness={0.85} />
+  </mesh>
+);
+const Placa = ({t, p, cor, giro = 0}: {t: [number, number, number]; p: [number, number, number]; cor: string; giro?: number}) => (
+  <mesh position={p} rotation={[0, 0, giro]} castShadow>
+    <boxGeometry args={t} />
+    <meshStandardMaterial color={cor} roughness={0.85} />
+  </mesh>
+);
+const Camadas = ({v}: {v: Pecas}) => (
+  <>
+    {v.cima.faixa && (
+      <mesh position={[0, 0.06, 0]}>
+        <cylinderGeometry args={[0.132, 0.132, 0.07, 32, 1, true]} />
+        <meshStandardMaterial color={v.cima.faixa} roughness={0.85} />
+      </mesh>
+    )}
+    {v.cima.gola && (
+      <mesh position={[0, 0.265, 0]} rotation={[Math.PI / 2, 0, 0]}>
+        <torusGeometry args={[0.052, 0.018, 10, 24]} />
+        <meshStandardMaterial color={v.cima.gola} roughness={0.85} />
+      </mesh>
+    )}
+    {v.colete && <Tronco r={0.139} c={0.22} y={0.02} cor={v.colete} />}
+    {v.paleto && (
+      <>
+        <Tronco r={0.138} c={0.3} y={-0.01} cor={v.paleto} />
+        <Placa t={[0.075, 0.24, 0.02]} p={[0, 0.08, 0.132]} cor={v.cima.cor} />
+        {[-1, 1].map((l) => <Placa key={l} t={[0.035, 0.25, 0.02]} p={[l * 0.042, 0.08, 0.137]} cor={v.paleto!} giro={l * -0.12} />)}
+      </>
+    )}
+    {v.gravata && <Placa t={[0.026, 0.22, 0.016]} p={[0, 0.085, 0.14]} cor={v.gravata} />}
+    {v.mochila && (
+      <>
+        <Placa t={[0.22, 0.32, 0.14]} p={[0, 0.03, -0.2]} cor={v.mochila} />
+        {[-1, 1].map((l) => <Placa key={l} t={[0.024, 0.26, 0.02]} p={[l * 0.085, 0.08, 0.1]} cor={v.mochila!} />)}
+      </>
+    )}
+  </>
+);
+
+export const Boneco = ({personagem: p, pose, posicao = [0, 0, 0], giro = 0, figurino}: {
+  personagem: Personagem; pose: Pose; posicao?: [number, number, number]; giro?: number; figurino?: string;
 }) => {
+  const v = vestir(p.id, figurino).pecas;
+  const shorts = v.baixo.tipo === 'shorts';
+  const manga = v.paleto ?? v.cima.cor;
   const e = p.altura / 1.65;
   const meio = p.ombros / 2;
   return (
@@ -99,10 +149,12 @@ export const Boneco = ({personagem: p, pose, posicao = [0, 0, 0], giro = 0}: {
       <group position={[0, pose.corpo, 0]}>
         {([['E', -1, pose.pernaE], ['D', 1, pose.pernaD]] as const).map(([k, l, q]) => (
           <group key={k} position={[l * 0.09, 0.82, 0]} rotation={[q.quadril, 0, 0]}>
-            <Osso c={0.38} r={0.07} cor={p.calca}>
+            {shorts && <Osso c={0.2} r={0.085} cor={v.baixo.cor} />}
+            <Osso c={0.38} r={shorts ? 0.062 : 0.07} cor={shorts ? p.pele : v.baixo.cor}>
               <group rotation={[q.joelho, 0, 0]}>
-                <Osso c={0.38} r={0.06} cor={p.calca}>
-                  <Bola r={0.07} cor={p.sapato} p={[0, 0, 0.04]} s={[1, 0.75, 1.6]} />
+                <Osso c={0.38} r={0.06} cor={v.meioes ?? (shorts ? p.pele : v.baixo.cor)}>
+                  <Bola r={0.07} cor={v.pes.cor} p={[0, 0, 0.04]} s={v.pes.tipo === 'sapato' ? [0.85, 0.6, 1.75] : [1, 0.75, 1.6]} />
+                  {v.pes.tipo === 'chuteira' && [-0.03, 0.06, 0.12].map((z) => <Bola key={z} r={0.014} cor="#f4f4f4" p={[0, -0.05, z]} />)}
                 </Osso>
               </group>
             </Osso>
@@ -110,14 +162,15 @@ export const Boneco = ({personagem: p, pose, posicao = [0, 0, 0], giro = 0}: {
         ))}
         <mesh position={[0, 1.06, 0]} scale={[p.ombros / 0.3, 1, 0.75]} castShadow>
           <capsuleGeometry args={[0.13, 0.3, 8, 24]} />
-          <meshStandardMaterial color={p.blusa} roughness={0.85} />
+          <meshStandardMaterial color={v.cima.cor} roughness={0.85} />
+          <Camadas v={v} />
         </mesh>
         {([['E', -1, pose.bracoE], ['D', 1, pose.bracoD]] as const).map(([k, l, b]) => (
           <group key={k} position={[l * (meio + 0.02), 1.24, 0]} rotation={[b.ombro, 0, l * b.lado]}>
-            <Bola r={0.065} cor={p.blusa} />
-            <Osso c={0.26} r={0.048} cor={p.blusa}>
+            <Bola r={0.065} cor={manga} />
+            <Osso c={0.26} r={0.048} cor={manga}>
               <group rotation={[b.cotovelo, 0, 0]}>
-                <Osso c={0.23} r={0.038} cor={p.pele}>
+                <Osso c={0.23} r={v.cima.mangas === 'longa' ? 0.044 : 0.038} cor={v.cima.mangas === 'longa' ? manga : p.pele}>
                   <Bola r={0.046} cor={p.pele} />
                 </Osso>
               </group>

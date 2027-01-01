@@ -4,7 +4,8 @@ saida/
 public/personagens/*
 public/cenarios/*
 public/audio/*
-public/characters/*
+public/characters/**
+!public/characters/**/
 public/backgrounds/*
 output/
 !public/**/LEIA.md

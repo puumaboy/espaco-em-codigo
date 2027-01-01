@@ -1,5 +1,6 @@
 export type Cabelo = 'cacheado' | 'ondulado' | 'curto';
 
+// Quem o personagem é. O que ele veste fica em src/figurinos/
 export type Personagem = {
   id: string;
   nome: string;
@@ -9,9 +10,6 @@ export type Personagem = {
   pele: string;
   cabelo: {cor: string; estilo: Cabelo; pontas?: string};
   olhos: string;
-  blusa: string;
-  calca: string;
-  sapato: string;
   oculos?: boolean;
   argolas?: boolean;
   referencia?: string; // imagem oficial, dentro de public/

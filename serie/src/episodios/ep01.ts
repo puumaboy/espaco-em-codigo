@@ -11,7 +11,7 @@ export const ep01: Episodio = {
   titulo: 'A caixa',
   cenas: [
     {
-      id: 'c1-gancho', duracao: 10, cenario: 'sotao', horario: 'tarde',
+      id: 'c1-gancho', duracao: 10, cenario: 'sotao', horario: 'tarde', momento: 'dia1-tarde', atividade: 'casa',
       camera: {de: [0.3, 1.6, 2.8], ate: [0, 1.5, 1.8], alvo: [0, 1.3, 0]},
       atores: [{quem: 'bryan', em: [0, 0, 0], expressao: 'surpreso'}],
       objetos: [{tipo: 'carta', em: [0, 1.05, 0.3]}],
@@ -19,7 +19,7 @@ export const ep01: Episodio = {
       letreiro: {texto: 'Um dia antes da mudança', em: 7},
     },
     {
-      id: 'c2-briga', duracao: 18, cenario: 'cozinha', horario: 'manha',
+      id: 'c2-briga', duracao: 18, cenario: 'cozinha', horario: 'manha', momento: 'dia1-manha', atividade: 'casa',
       camera: {de: [1.2, 1.9, 5.4], ate: [-0.4, 1.7, 4.7], alvo: [0, 1.1, 0]},
       atores: [
         {quem: 'carla', em: [-0.55, 0, 0], giro: 0.5},
@@ -35,7 +35,7 @@ export const ep01: Episodio = {
       ],
     },
     {
-      id: 'c3-despedida', duracao: 20, cenario: 'sotao', horario: 'tarde',
+      id: 'c3-despedida', duracao: 20, cenario: 'sotao', horario: 'tarde', momento: 'dia1-tarde', atividade: 'casa',
       camera: {de: [-0.8, 1.9, 5.4], ate: [0.4, 1.7, 4.7], alvo: [0, 1.1, 0]},
       atores: [
         {quem: 'pedro', em: [-1.3, 0, -0.3], ate: [-0.55, 0, 0], giro: 0.4, acao: 'andando', expressao: 'feliz'},
@@ -50,7 +50,7 @@ export const ep01: Episodio = {
       ],
     },
     {
-      id: 'c4-caixa', duracao: 22, cenario: 'sotao', horario: 'tarde',
+      id: 'c4-caixa', duracao: 22, cenario: 'sotao', horario: 'tarde', momento: 'dia1-tarde', atividade: 'casa',
       camera: {de: [0, 2.6, 5.2], ate: [0, 2.2, 4.3], alvo: [0, 0.9, 0]},
       atores: [
         {quem: 'bryan', em: [-0.4, 0, 0], giro: 0.5, expressao: 'surpreso'},
@@ -65,7 +65,7 @@ export const ep01: Episodio = {
       ],
     },
     {
-      id: 'c5-quem-era', duracao: 25, cenario: 'sotao', horario: 'tarde',
+      id: 'c5-quem-era', duracao: 25, cenario: 'sotao', horario: 'tarde', momento: 'dia1-tarde', atividade: 'casa',
       camera: {de: [0.8, 1.9, 5], ate: [0, 1.7, 4.1], alvo: [-0.1, 1.2, 0]},
       atores: [
         {quem: 'bryan', em: [-0.35, 0, 0.1], giro: 0.25, expressao: 'feliz'},
@@ -80,7 +80,7 @@ export const ep01: Episodio = {
       ],
     },
     {
-      id: 'c6-espiao', duracao: 15, cenario: 'sotao', horario: 'tarde',
+      id: 'c6-espiao', duracao: 15, cenario: 'sotao', horario: 'tarde', momento: 'dia1-tarde', atividade: 'casa',
       camera: {de: [0, 2, 5.8], ate: [0.3, 1.8, 5], alvo: [0, 1.1, 0]},
       atores: [
         {quem: 'ryan', em: [0.75, 0, -0.4], giro: -0.5, expressao: 'feliz'},
@@ -97,7 +97,7 @@ export const ep01: Episodio = {
       ],
     },
     {
-      id: 'c7-porta-azul', duracao: 10, cenario: 'sotao', horario: 'tarde',
+      id: 'c7-porta-azul', duracao: 10, cenario: 'sotao', horario: 'tarde', momento: 'dia1-tarde', atividade: 'casa',
       camera: {de: [0.3, 1.6, 2.8], ate: [-0.3, 1.7, 3.6], alvo: [0, 1.25, 0]},
       atores: [
         {quem: 'bryan', em: [-0.3, 0, 0.2], expressao: 'assustado'},

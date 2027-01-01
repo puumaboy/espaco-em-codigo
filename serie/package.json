@@ -6,6 +6,7 @@
     "estudio": "remotion studio src/index.ts",
     "conferir": "tsc --noEmit",
     "teste": "remotion render src/index.ts Teste saida/teste.mp4",
+    "figurinos": "remotion still src/index.ts Figurinos saida/figurinos.png",
     "validar": "node scripts/validar.mjs",
     "episodio": "tsc --noEmit && node scripts/validar.mjs && remotion render src/index.ts ep01 saida/ep01.mp4"
   },
