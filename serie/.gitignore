@@ -1,0 +1,10 @@
+node_modules/
+saida/
+# O repositório é público: suas imagens, cenários e áudios não vão para o GitHub
+public/personagens/*
+public/cenarios/*
+public/audio/*
+public/characters/*
+public/backgrounds/*
+output/
+!public/**/LEIA.md

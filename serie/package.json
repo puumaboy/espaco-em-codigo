@@ -1,0 +1,29 @@
+{
+  "name": "serie-a-caixa-da-minha-mae",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "estudio": "remotion studio src/index.ts",
+    "conferir": "tsc --noEmit",
+    "teste": "remotion render src/index.ts Teste saida/teste.mp4",
+    "validar": "node scripts/validar.mjs",
+    "episodio": "tsc --noEmit && node scripts/validar.mjs && remotion render src/index.ts ep01 saida/ep01.mp4"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.553",
+    "@remotion/media-utils": "^4.0.553",
+    "@remotion/three": "^4.0.553",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.553",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.188.0",
+    "typescript": "^5.9.3"
+  }
+}
